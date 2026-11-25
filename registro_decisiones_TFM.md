@@ -36,15 +36,30 @@ permite distinguir una enmienda justificada de un ajuste a la vista de los datos
 Las entradas D13-D15, D17 y D18 se registraron a posteriori el 2026-11-23; la
 fecha indica cuándo se tomó la decisión.
 
-## Pendientes de decidir antes de la evaluación externa
+## Cierre del registro (2026-11-25)
 
-Ninguno. P01 se cerró en D21.
+**Decisiones pendientes.** Ninguna. La única cuestión abierta (P01, receta de referencia)
+se cerró en D21, antes de ejecutar el protocolo.
 
-## Enmiendas a la planificación pendientes de redactar al final
+**Enmiendas a la planificación.** `planificacion_TFM.ipynb` se conserva tal como se
+fijó, sin reescribirlo. Las diferencias entre la planificación y el análisis realizado
+quedan documentadas en las entradas D04, D05, D06 y D08-D23 de este registro y en la
+memoria (apartado 3.1 y Anexo A). De los paquetes previstos en la planificación no se
+usaron XGBoost, LightGBM, CatBoost, pingouin ni MAPIE: el *boosting* se implementó con
+`HistGradientBoostingClassifier` de scikit-learn.
 
-Las de D04, D05, D06, D08–D23, la tabla de paquetes (XGBoost, LightGBM,
-CatBoost, pingouin y MAPIE no instalados; boosting con `HistGradientBoostingClassifier`)
-y el diagrama de flujo (5.110 → 4.254 adultos → 4.253 tras D04 → 4.248 en el
-modelo ajustado tras D05). `12_population_flow.csv` y `cohort_summary.csv`
-conservan las cifras anteriores a D04 (5.110 / 4.254) y deben regenerarse o
-anotarse.
+**Diagrama de flujo definitivo.**
+`reports/cierre_fase6/cierre_tablas/diagrama_flujo.csv`: 5.110 registros → 4.254
+adultos → 4.253 tras D04 → 4.248 en el modelo ajustado de asociación tras D05.
+
+**Tablas con cifras anteriores a D04.** Se conservan sin modificar como registro de la
+ejecución en que se generaron:
+
+- `reports/audit_fase2/tables_audit2/12_population_flow.csv` (4.254 adultos): flujo de
+  la auditoría, que es anterior a la exclusión del registro con `gender = Other`
+  aplicada en el preprocesamiento (D04).
+- `reports/preprocessing/preproc_tables/cohort_summary.csv` (5.110 / 4.254): versión
+  anterior a D04. La vigente es `reports/preprocessing/tables/cohort_summary.csv`
+  (5.109 / 4.253).
+
+Las rutas de esta sección son relativas a `dataTFM/processed_dataTFM/`.
