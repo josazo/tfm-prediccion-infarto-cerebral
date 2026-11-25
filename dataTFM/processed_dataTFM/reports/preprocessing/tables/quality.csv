@@ -1,0 +1,13 @@
+variable,dtype,missing_n,missing_pct,unique_n
+id,string,0,0.0,5110
+gender,string,0,0.0,3
+age,float64,0,0.0,104
+hypertension,Int64,0,0.0,2
+heart_disease,Int64,0,0.0,2
+ever_married,string,0,0.0,2
+work_type,string,0,0.0,5
+Residence_type,string,0,0.0,2
+avg_glucose_level,float64,0,0.0,3979
+bmi,float64,201,3.9334637964774952,418
+smoking_status,string,0,0.0,4
+stroke,Int64,0,0.0,2

@@ -1,0 +1,18 @@
+﻿variable,category,stroke_0,stroke_1,zero_cell
+gender,Female,2365,119,False
+gender,Male,1494,89,False
+hypertension,0.0,3469,148,False
+hypertension,1.0,390,60,False
+heart_disease,0.0,3657,168,False
+heart_disease,1.0,202,40,False
+ever_married,No,841,22,False
+ever_married,Yes,3018,186,False
+work_type,Govt_job,596,28,False
+work_type,Private,2553,127,False
+work_type,Self-employed,710,53,False
+Residence_type,Rural,1899,99,False
+Residence_type,Urban,1960,109,False
+smoking_status,Unknown,787,28,False
+smoking_status,formerly smoked,756,57,False
+smoking_status,never smoked,1627,84,False
+smoking_status,smokes,689,39,False

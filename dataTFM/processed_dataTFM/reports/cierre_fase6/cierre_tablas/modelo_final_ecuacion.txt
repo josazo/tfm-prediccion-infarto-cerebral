@@ -1,0 +1,4 @@
+logit(p) = -7.3466 +0.06820 · age +0.00415 · avg_glucose_level +0.20963 · [hypertension = 1] +0.08159 · [heart_disease = 1] -0.09497 · [work_type = Govt_job] -0.09497 · [work_type = Never_worked] -0.12989 · [work_type = Self-employed] +0.05137 · [smoking_status = Unknown] +0.05137 · [smoking_status = formerly smoked] +0.05137 · [smoking_status = smokes]
+
+IMC ausente: imputar 29.20 kg/m² (mediana del ajuste).
+Términos con coeficiente 0 (excluidos por L1) omitidos.

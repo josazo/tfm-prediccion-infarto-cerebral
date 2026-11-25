@@ -1,0 +1,5 @@
+rule,n,action
+bmi < 10 or > 60,13,review_without_automatic_exclusion
+age > 120,0,review_without_automatic_exclusion
+gender Other,1,review_without_automatic_exclusion
+children with age >= 18,0,review_without_automatic_exclusion

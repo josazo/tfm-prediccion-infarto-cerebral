@@ -1,0 +1,22 @@
+﻿term,selected_fraction,positive_fraction_if_selected,median_coef
+numeric__age,1.0,1.0,1.270244322666561
+numeric__avg_glucose_level,1.0,1.0,0.20532937063069645
+nominal__hypertension_0,0.93,0.005376344086021506,-0.18330306747001374
+nominal__hypertension_1,0.93,0.9946236559139785,0.1334246603835461
+nominal__heart_disease_0,0.775,0.01935483870967742,-0.11985507282602118
+nominal__smoking_status_never smoked,0.76,0.006578947368421052,-0.1122303571143086
+nominal__heart_disease_1,0.76,0.9736842105263158,0.07769156122943446
+numeric__bmi,0.735,0.5578231292517006,0.0
+nominal__work_type_Self-employed,0.7,0.0,-0.10883318556411033
+nominal__work_type_Private,0.685,1.0,0.09175451746581195
+nominal__Residence_type_Rural,0.645,0.13953488372093023,-0.016237538077281646
+nominal__Residence_type_Urban,0.61,0.8032786885245902,0.0
+nominal__smoking_status_smokes,0.595,0.9747899159663865,0.034945366836293706
+nominal__ever_married_Yes,0.59,0.0847457627118644,-0.023787012333903818
+nominal__gender_Female,0.59,0.3050847457627119,0.0
+nominal__gender_Male,0.58,0.6120689655172413,0.0
+nominal__ever_married_No,0.58,0.8879310344827587,0.0006582266388542476
+nominal__smoking_status_formerly smoked,0.52,0.75,0.0
+nominal__smoking_status_Unknown,0.475,0.3263157894736842,0.0
+nominal__work_type_Govt_job,0.22,0.6136363636363636,0.0
+nominal__work_type_Never_worked,0.005,0.0,0.0

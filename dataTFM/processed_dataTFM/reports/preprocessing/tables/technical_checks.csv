@@ -1,0 +1,8 @@
+check,status
+median_learned_only_from_training,passed
+test_rows_unchanged,passed
+logistic_splines_True,passed
+rf_splines_False,passed
+boosting_splines_False,passed
+multiple_imputation_two_draws,passed
+smotenc_training_only,passed

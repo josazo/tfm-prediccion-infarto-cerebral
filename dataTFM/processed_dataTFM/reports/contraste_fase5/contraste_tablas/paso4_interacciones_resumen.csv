@@ -1,0 +1,3 @@
+﻿model,patients,interaction_share
+random_forest,1500,0.28968811559190555
+hist_gb,1500,0.22640648232810462

@@ -1,0 +1,16 @@
+﻿population,variable,reference,comparison,or_crude,ci_low,ci_high,continuity_correction_0_5,interval_method
+adult,gender,Female,Male,1.2068173377168245,0.9311770276972285,1.5640507049616286,False,Wald log-OR; cautela en tablas escasas
+adult,hypertension,0,1,3.0245734575893137,2.2428365176973495,4.0787835083699235,False,Wald log-OR; cautela en tablas escasas
+adult,heart_disease,0,1,3.893991228070176,2.758663172546186,5.496563638210388,False,Wald log-OR; cautela en tablas escasas
+adult,ever_married,No,Yes,2.2704543036493243,1.5118331581720081,3.409743143345739,False,Wald log-OR; cautela en tablas escasas
+adult,Residence_type,Rural,Urban,1.148546454741145,0.8874682660843817,1.4864294410421495,False,Wald log-OR; cautela en tablas escasas
+full,gender,Female,Male,1.0888274019654614,0.8420196638941208,1.4079779393607275,False,Wald log-OR; cautela en tablas escasas
+full,hypertension,0,1,3.69672131147541,2.7433699048060736,4.9813728840487865,False,Wald log-OR; cautela en tablas escasas
+full,heart_disease,0,1,4.705283410437113,3.335599640345025,6.637394879394051,False,Wald log-OR; cautela en tablas escasas
+full,ever_married,No,Yes,4.181736134805243,2.826635509996129,6.186477541690491,False,Wald log-OR; cautela en tablas escasas
+full,Residence_type,Rural,Urban,1.1543766975341645,0.8940343287317779,1.4905306395786924,False,Wald log-OR; cautela en tablas escasas
+age40,gender,Female,Male,1.1642270690251326,0.8930171444598889,1.5178036353049342,False,Wald log-OR; cautela en tablas escasas
+age40,hypertension,0,1,2.147827708907254,1.5851059625117543,2.910318916370599,False,Wald log-OR; cautela en tablas escasas
+age40,heart_disease,0,1,2.651012681324697,1.8746122619605368,3.748971656247656,False,Wald log-OR; cautela en tablas escasas
+age40,ever_married,No,Yes,0.7776495899722491,0.5065534364656168,1.1938303863921271,False,Wald log-OR; cautela en tablas escasas
+age40,Residence_type,Rural,Urban,1.1569825353609138,0.888116134741934,1.5072449815576616,False,Wald log-OR; cautela en tablas escasas

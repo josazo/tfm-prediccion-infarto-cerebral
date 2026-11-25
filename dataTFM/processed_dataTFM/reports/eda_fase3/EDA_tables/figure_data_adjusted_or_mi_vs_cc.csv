@@ -1,0 +1,27 @@
+﻿term,label,analysis,odds_ratio,ci_low_or,ci_high_or,error_plus,error_minus
+"C(gender, Treatment(reference='Female'))[T.Male]",gender [ref='Female'))[T.Male],Principal: imputación múltiple (n=4248),1.0349419456654776,0.7848269502695321,1.3647656091957547,0.32982366353027714,0.2501149953959455
+"C(ever_married, Treatment(reference='No'))[T.Yes]",ever_married [ref='No'))[T.Yes],Principal: imputación múltiple (n=4248),0.8089171702388622,0.5230742376071444,1.2509639000777868,0.44204672983892457,0.2858429326317178
+"C(work_type, Treatment(reference='Private'))[T.Govt_job]",work_type [ref='Private'))[T.Govt_job],Principal: imputación múltiple (n=4248),0.8754272098654288,0.5869425661431775,1.3057032220522615,0.43027601218683276,0.28848464372225124
+"C(work_type, Treatment(reference='Private'))[T.Self-employed]",work_type [ref='Private'))[T.Self-employed],Principal: imputación múltiple (n=4248),0.6918990234704473,0.5004874819036247,0.956515948927456,0.26461692545700866,0.1914115415668226
+"C(Residence_type, Treatment(reference='Rural'))[T.Urban]",Residence_type [ref='Rural'))[T.Urban],Principal: imputación múltiple (n=4248),1.0863800175214449,0.8293524418069115,1.4230639267167822,0.3366839091953373,0.2570275757145334
+"C(smoking_status, Treatment(reference='never smoked'))[T.Unknown]",smoking_status [ref='never smoked'))[T.Unknown],Principal: imputación múltiple (n=4248),1.1356792469414076,0.7714601811311761,1.6718521363503733,0.5361728894089657,0.36421906581023156
+"C(smoking_status, Treatment(reference='never smoked'))[T.formerly smoked]",smoking_status [ref='never smoked'))[T.formerly smoked],Principal: imputación múltiple (n=4248),1.2217929431847967,0.8677612291567326,1.7202635308641414,0.4984705876793447,0.3540317140280641
+"C(smoking_status, Treatment(reference='never smoked'))[T.smokes]",smoking_status [ref='never smoked'))[T.smokes],Principal: imputación múltiple (n=4248),1.368531620800835,0.9178113937649857,2.0405922282670295,0.6720606074661946,0.45072022703584924
+age10,age10,Principal: imputación múltiple (n=4248),2.0904807089523434,1.8652431803417246,2.342916806001275,0.25243609704893144,0.22523752861061874
+glucose10,glucose10,Principal: imputación múltiple (n=4248),1.0417282569073623,1.0175361620680738,1.066495522904719,0.02476726599735679,0.024192094839288414
+bmi5,bmi5,Principal: imputación múltiple (n=4248),1.006205829091773,0.8974613667313789,1.1281267450939767,0.12192091600220367,0.10874446236039415
+hypertension,hypertension,Principal: imputación múltiple (n=4248),1.4945460494867386,1.0837879778545052,2.060982350494646,0.5664363010079072,0.41075807163223343
+heart_disease,heart_disease,Principal: imputación múltiple (n=4248),1.3218376807273577,0.9112686911204576,1.9173871232669357,0.595549442539578,0.41056898960690014
+"C(gender, Treatment(reference='Female'))[T.Male]",gender [ref='Female'))[T.Male],Sensibilidad: casos completos (n=4067),0.9979872137248995,0.7394559488144342,1.3469071150962204,0.3489199013713209,0.2585312649104653
+"C(ever_married, Treatment(reference='No'))[T.Yes]",ever_married [ref='No'))[T.Yes],Sensibilidad: casos completos (n=4067),0.8665934336783166,0.5380869380128636,1.3956558433990862,0.5290624097207696,0.3285064956654531
+"C(work_type, Treatment(reference='Private'))[T.Govt_job]",work_type [ref='Private'))[T.Govt_job],Sensibilidad: casos completos (n=4067),0.8606176666440942,0.559128035399312,1.324674709990113,0.4640570433460188,0.30148963124478223
+"C(work_type, Treatment(reference='Private'))[T.Self-employed]",work_type [ref='Private'))[T.Self-employed],Sensibilidad: casos completos (n=4067),0.6612647360513256,0.46446201342145366,0.9414570804701069,0.28019234441878127,0.19680272262987197
+"C(Residence_type, Treatment(reference='Rural'))[T.Urban]",Residence_type [ref='Rural'))[T.Urban],Sensibilidad: casos completos (n=4067),1.015523670160357,0.7587379403251348,1.3592154416504247,0.3436917714900678,0.2567857298352222
+"C(smoking_status, Treatment(reference='never smoked'))[T.Unknown]",smoking_status [ref='never smoked'))[T.Unknown],Sensibilidad: casos completos (n=4067),0.8145390853762279,0.5184672381693052,1.2796834067052179,0.46514432132899,0.2960718472069227
+"C(smoking_status, Treatment(reference='never smoked'))[T.formerly smoked]",smoking_status [ref='never smoked'))[T.formerly smoked],Sensibilidad: casos completos (n=4067),1.0670600865872282,0.7399405581465537,1.53879553681936,0.4717354502321318,0.3271195284406745
+"C(smoking_status, Treatment(reference='never smoked'))[T.smokes]",smoking_status [ref='never smoked'))[T.smokes],Sensibilidad: casos completos (n=4067),1.4548175645602635,0.960186413327178,2.204253379111159,0.7494358145508955,0.49463115123308543
+age10,age10,Sensibilidad: casos completos (n=4067),2.054136628017851,1.8162615179308594,2.3231661547129536,0.2690295266951028,0.23787511008699136
+glucose10,glucose10,Sensibilidad: casos completos (n=4067),1.048418939712124,1.0224013734345447,1.0750985881940085,0.026679648481884533,0.02601756627757923
+bmi5,bmi5,Sensibilidad: casos completos (n=4067),1.0126966630491294,0.9020533946210095,1.1369111157568674,0.12421445270773801,0.11064326842811989
+hypertension,hypertension,Sensibilidad: casos completos (n=4067),1.6919441158521167,1.2044228166761042,2.3768022753561278,0.6848581595040111,0.4875212991760125
+heart_disease,heart_disease,Sensibilidad: casos completos (n=4067),1.4212684850591157,0.9501728244913783,2.1259333613372178,0.704664876278102,0.47109566056773744

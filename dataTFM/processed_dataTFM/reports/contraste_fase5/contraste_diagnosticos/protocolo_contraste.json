@@ -1,0 +1,58 @@
+{
+  "fixed_utc": "2026-11-18T15:19:40.636382+00:00",
+  "decision_date": "2026-11-18",
+  "permutation": {
+    "units": [
+      "age",
+      "avg_glucose_level",
+      "bmi",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "smoking_status",
+      "bloque_social",
+      "bloque_clinico"
+    ],
+    "groups": {
+      "bloque_social": [
+        "ever_married",
+        "work_type"
+      ],
+      "bloque_clinico": [
+        "hypertension",
+        "heart_disease"
+      ]
+    },
+    "n_permutations": 30,
+    "metrics": [
+      "log_loss (principal)",
+      "auroc",
+      "average_precision"
+    ]
+  },
+  "shap": {
+    "linear": "LinearExplainer, Independent masker, fondo 200 del entrenamiento del pliegue",
+    "trees": "TreeExplainer tree_path_dependent",
+    "aggregation": "suma por variable original",
+    "scales": {
+      "logit_spline_l2": "log-odds",
+      "elastic_net": "log-odds",
+      "hist_gb": "log-odds",
+      "random_forest": "probabilidad"
+    }
+  },
+  "interactions": {
+    "models": [
+      "random_forest",
+      "hist_gb"
+    ],
+    "patients_per_fold": 300
+  },
+  "error_threshold": 0.1,
+  "deviation": "SHAP intervencional sustituido por path-dependent en árboles por falta de aditividad en HGB.",
+  "external_evidence": "INTERSTROKE 2016; AHA/ASA 2024; revisiones de edad e IMC; literatura del conjunto Kaggle",
+  "seed": 42
+}

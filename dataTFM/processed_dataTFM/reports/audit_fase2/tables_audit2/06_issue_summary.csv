@@ -1,0 +1,4 @@
+severity,variable,rule,rows_flagged
+revisar,bmi,IMC_mayor_60_revisar,13
+revisar,smoking_status,tabaquismo_en_menor_revisar,34
+revisar,work_type,categoria_laboral_menor_16_revisar,60

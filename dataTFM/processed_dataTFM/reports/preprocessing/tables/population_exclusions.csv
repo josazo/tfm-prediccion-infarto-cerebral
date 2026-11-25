@@ -1,0 +1,4 @@
+rule,cohort,n_excluded,events_excluded,ids
+gender_other_n1,full,1,0,56156
+gender_other_n1,adult,1,0,56156
+gender_other_n1,age40,0,0,

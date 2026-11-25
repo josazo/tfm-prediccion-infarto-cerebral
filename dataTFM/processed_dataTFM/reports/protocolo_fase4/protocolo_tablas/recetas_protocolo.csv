@@ -1,0 +1,9 @@
+﻿recipe,model,imputation,splines,smote,complexity_rank,role,eligible_for_selection,grid,grid_size
+null,null,median,False,False,0,reference,False,{},1
+logistic_median,logistic,median,False,False,1,candidate,True,"{""C"": [0.01, 0.1, 1.0, 10.0]}",4
+logistic_elasticnet,elasticnet,median,False,False,1,candidate,True,"{""C"": [0.01, 0.1, 1.0, 10.0], ""l1_ratio"": [0.25, 0.5, 0.75, 1.0]}",16
+logistic_multiple,logistic,multiple,False,False,2,candidate,True,{},1
+logistic_splines,logistic,median,True,False,3,candidate,True,"{""C"": [0.01, 0.1, 1.0, 10.0]}",4
+random_forest,rf,median,False,False,4,candidate,True,"{""min_samples_leaf"": [5, 20, 50], ""max_features"": [""sqrt"", 0.5]}",6
+boosting,boosting,median,False,False,4,candidate,True,"{""learning_rate"": [0.03, 0.1], ""max_iter"": [100, 300], ""max_leaf_nodes"": [7, 15]}",8
+logistic_smotenc,logistic,median,False,True,5,sensitivity,False,"{""C"": [0.01, 0.1, 1.0, 10.0]}",4

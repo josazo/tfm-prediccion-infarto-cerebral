@@ -1,0 +1,55 @@
+﻿model,term,coef_standardized,nonzero
+logit_spline_l2,numeric__age_sp_0,-0.22963428318311888,True
+logit_spline_l2,numeric__age_sp_1,-0.4456092053889218,True
+logit_spline_l2,numeric__age_sp_2,-0.2760200277288286,True
+logit_spline_l2,numeric__age_sp_3,0.10846919695172991,True
+logit_spline_l2,numeric__age_sp_4,0.48228489956163967,True
+logit_spline_l2,numeric__avg_glucose_level_sp_0,-0.11784504525857674,True
+logit_spline_l2,numeric__avg_glucose_level_sp_1,0.06962235637387579,True
+logit_spline_l2,numeric__avg_glucose_level_sp_2,-0.12751505882601016,True
+logit_spline_l2,numeric__avg_glucose_level_sp_3,0.05840411721221874,True
+logit_spline_l2,numeric__avg_glucose_level_sp_4,0.0691168495915278,True
+logit_spline_l2,numeric__bmi_sp_0,-0.020716860971199937,True
+logit_spline_l2,numeric__bmi_sp_1,-0.07582033360485961,True
+logit_spline_l2,numeric__bmi_sp_2,0.06624880114643206,True
+logit_spline_l2,numeric__bmi_sp_3,-0.016930290589789867,True
+logit_spline_l2,numeric__bmi_sp_4,-0.01071154173076413,True
+logit_spline_l2,nominal__gender_Female,-0.0039898312874905245,True
+logit_spline_l2,nominal__gender_Male,0.0037140654511789665,True
+logit_spline_l2,nominal__hypertension_0,-0.14947452940480543,True
+logit_spline_l2,nominal__hypertension_1,0.14919876356849512,True
+logit_spline_l2,nominal__heart_disease_0,-0.10869189567801447,True
+logit_spline_l2,nominal__heart_disease_1,0.10841612984170729,True
+logit_spline_l2,nominal__ever_married_No,0.05424570647095276,True
+logit_spline_l2,nominal__ever_married_Yes,-0.05452147230726434,True
+logit_spline_l2,nominal__work_type_Govt_job,-0.016094839363976095,True
+logit_spline_l2,nominal__work_type_Never_worked,-0.00034538474729284784,True
+logit_spline_l2,nominal__work_type_Private,0.11268973390051153,True
+logit_spline_l2,nominal__work_type_Self-employed,-0.09652527562555378,True
+logit_spline_l2,nominal__Residence_type_Rural,-0.039210788222374476,True
+logit_spline_l2,nominal__Residence_type_Urban,0.03893502238606189,True
+logit_spline_l2,nominal__smoking_status_Unknown,-0.009828503661387003,True
+logit_spline_l2,nominal__smoking_status_formerly smoked,0.03829947626680746,True
+logit_spline_l2,nominal__smoking_status_never smoked,-0.09686386428144778,True
+logit_spline_l2,nominal__smoking_status_smokes,0.0681171258397163,True
+elastic_net,numeric__age,1.2156984005410314,True
+elastic_net,numeric__avg_glucose_level,0.19829179056378599,True
+elastic_net,numeric__bmi,0.0,False
+elastic_net,nominal__gender_Female,0.0,False
+elastic_net,nominal__gender_Male,0.0,False
+elastic_net,nominal__hypertension_0,-0.10933982762618419,True
+elastic_net,nominal__hypertension_1,0.10029317372824667,True
+elastic_net,nominal__heart_disease_0,-0.04514561823313682,True
+elastic_net,nominal__heart_disease_1,0.036439978753687145,True
+elastic_net,nominal__ever_married_No,0.0,False
+elastic_net,nominal__ever_married_Yes,0.0,False
+elastic_net,nominal__work_type_Govt_job,0.0,False
+elastic_net,nominal__work_type_Never_worked,0.0,False
+elastic_net,nominal__work_type_Private,0.09497372859582502,True
+elastic_net,nominal__work_type_Self-employed,-0.034915670665596164,True
+elastic_net,nominal__Residence_type_Rural,0.0,False
+elastic_net,nominal__Residence_type_Urban,0.0,False
+elastic_net,nominal__smoking_status_Unknown,0.0,False
+elastic_net,nominal__smoking_status_formerly smoked,0.0,False
+elastic_net,nominal__smoking_status_never smoked,-0.05136815534237978,True
+elastic_net,nominal__smoking_status_smokes,0.0,False

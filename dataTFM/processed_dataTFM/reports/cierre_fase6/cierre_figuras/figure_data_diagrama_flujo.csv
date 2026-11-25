@@ -1,0 +1,8 @@
+﻿stage,n,events,events_pct,bmi_missing,note
+1. Registros originales,5110,249,4.87,201,
+Excluidos: menores de 18 años,856,2,0.23,20,se conservan en la cohorte full (pregunta 3)
+"2. Adultos (auditoría, fase 2)",4254,247,5.81,181,
+Excluido: gender = Other (D04),1,0,0.0,0,id 56156; también de full y age40
+3. Adultos: población principal (fases 3-6),4253,247,5.81,181,
+Excluidos del modelo ajustado: work_type = Never_worked (D05),5,0,0.0,0,solo del modelo de asociación ajustado del EDA
+4. Adultos en el modelo ajustado del EDA,4248,247,5.81,181,

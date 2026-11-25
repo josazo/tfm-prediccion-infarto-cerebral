@@ -1,0 +1,6 @@
+﻿outer_fold,best_recipe,best_inner_log_loss,one_se_limit,recipes_within_1se,selected_recipe,selected_params
+0,logistic_elasticnet,0.186626528047605,0.19122009346863092,"boosting, logistic_elasticnet, logistic_median, logistic_multiple, logistic_splines, random_forest",logistic_elasticnet,"{""C"": 0.1, ""l1_ratio"": 1.0}"
+1,logistic_elasticnet,0.1856874472994404,0.1896508446160193,"boosting, logistic_elasticnet, logistic_median, logistic_multiple, logistic_splines, random_forest",logistic_elasticnet,"{""C"": 0.1, ""l1_ratio"": 0.75}"
+2,random_forest,0.18575606379481052,0.1926280269796234,"boosting, logistic_elasticnet, logistic_median, logistic_multiple, logistic_splines, random_forest",logistic_elasticnet,"{""C"": 0.1, ""l1_ratio"": 0.25}"
+3,boosting,0.18605938770080072,0.18974810337378012,"boosting, logistic_elasticnet, logistic_median, logistic_multiple, logistic_splines, random_forest",logistic_elasticnet,"{""C"": 0.1, ""l1_ratio"": 1.0}"
+4,logistic_median,0.18174339061857767,0.18343107830108718,"logistic_elasticnet, logistic_median, logistic_multiple, logistic_splines",logistic_median,"{""C"": 0.1}"

@@ -1,0 +1,8 @@
+# ============================================================
+# .gitattributes del repositorio del TFM
+# Git no debe modificar ningún archivo al subirlo ni al descargarlo.
+# Los cuadernos verifican las huellas SHA-256 de sus entradas y salidas;
+# si Git convirtiera los finales de línea (CRLF de Windows a LF),
+# las huellas dejarían de coincidir (por ejemplo, la de recipes.json).
+# ============================================================
+* -text

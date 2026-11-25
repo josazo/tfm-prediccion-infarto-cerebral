@@ -1,0 +1,124 @@
+{
+  "timestamp_utc": "2026-11-24T10:18:19.401833+00:00",
+  "status": "completed",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "sources": [
+    {
+      "role": "original",
+      "path": "dataTFM\\stroke.csv",
+      "sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420"
+    },
+    {
+      "role": "adult_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\X_adult_unimputed.csv",
+      "sha256": "bdb54ebd881e9560e3344e90609760b632329c26be50e11bd01d0a07abb38b6c"
+    },
+    {
+      "role": "adult_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\y_adult.csv",
+      "sha256": "2e04d40c742f5c41d701f5d1add5be1cf7c94700f7ab9436bb74fb8ebc863484"
+    },
+    {
+      "role": "adult_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_traceability.csv",
+      "sha256": "27f79d9b6a8932394828bc3e456e553919b9abe415e83b9ba1120fe46e448301"
+    },
+    {
+      "role": "recipes",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\recipes.json",
+      "sha256": "77f1337e5bc7e922d4fd06ed98e1f4837128ee685ba2e02fc3413899cdf98cc3"
+    },
+    {
+      "role": "modelo_final",
+      "path": "dataTFM\\processed_dataTFM\\reports\\protocolo_fase4\\protocolo_modelos\\modelo_final_logistic_elasticnet.joblib",
+      "sha256": "e6af88fd164e08153d77a676026012816bf917f6195171abad7831a4a16d44a4"
+    },
+    {
+      "role": "oof_protocolo",
+      "path": "dataTFM\\processed_dataTFM\\reports\\protocolo_fase4\\protocolo_predicciones\\oof_protocolo_adult_all.csv",
+      "sha256": "06801558013206d81e0e03403302f62cd54197124f93a31c074f8b1bcfb31579"
+    },
+    {
+      "role": "manifiesto_protocolo",
+      "path": "dataTFM\\processed_dataTFM\\reports\\protocolo_fase4\\protocolo_diagnosticos\\execution_manifest_protocolomodelado4.json",
+      "sha256": "9085019fe52a54023de6a9023ce5396bfff58d4115bdef2834ad473280d3bd7a"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "parameters": {
+    "shrinkage_target": 0.9,
+    "delta_r2": 0.05,
+    "margin_risk": 0.05,
+    "margin_risk_low_prevalence": 0.01,
+    "nagelkerke_conservative": 0.15,
+    "P_linear": 14,
+    "P_splines": 26,
+    "r2_cs_observed": 0.06806505028471077,
+    "r2_cs_conservative": 0.05371131379997466,
+    "reference_check_pmsampsize": {
+      "n_criterion_1": 623,
+      "n_criterion_2": 662,
+      "n_criterion_3": 221,
+      "n_minimum": 662
+    }
+  },
+  "limitations": [
+    "Tamaño muestral calculado retrospectivamente sobre un conjunto público de tamaño fijo.",
+    "Coeficientes penalizados: contraídos hacia 0, sin IC; no son estimaciones de asociación.",
+    "Validación interna; el modelo no está destinado a uso clínico."
+  ],
+  "outputs": [
+    {
+      "path": "cierre_tablas\\cohortes_finales.csv",
+      "bytes": 288,
+      "sha256": "c97737515f9647d19b913e3bfe4d1e17801e86b889456786037bfc8f2c5f1479"
+    },
+    {
+      "path": "cierre_tablas\\diagrama_flujo.csv",
+      "bytes": 560,
+      "sha256": "3e63d2774791f10ea1cdf6b3ecc92bbdfb30daf77baee99faf621a1331861712"
+    },
+    {
+      "path": "cierre_tablas\\modelo_final_coeficientes.csv",
+      "bytes": 1395,
+      "sha256": "1901cc57c59185df0be5c372fe4964096ab98f27d4925223ce99aaec70972a53"
+    },
+    {
+      "path": "cierre_tablas\\modelo_final_ecuacion.txt",
+      "bytes": 484,
+      "sha256": "cd18cf5534d4a312419bd9e15ddf682fde911f0821e6fd5255fdda786a8ff39e"
+    },
+    {
+      "path": "cierre_tablas\\modelo_final_especificacion.json",
+      "bytes": 2264,
+      "sha256": "1da47b29e8bc68f9ee324dd32a1e8118c3710dcfeb809618c0b623a404bbe7d6"
+    },
+    {
+      "path": "cierre_tablas\\tamano_muestral_riley.csv",
+      "bytes": 1361,
+      "sha256": "f22db9c93ec8b60cbbb2bc17b15e9195130b4b69e9466b4f5373f54349a6005b"
+    },
+    {
+      "path": "cierre_figuras\\diagrama_flujo.png",
+      "bytes": 118172,
+      "sha256": "fa31a257c4aacce2874b44ccb91c4ef710f79782781c566f2a1bcc304518da62"
+    },
+    {
+      "path": "cierre_figuras\\diagrama_flujo.png.meta.json",
+      "bytes": 214,
+      "sha256": "9a6a4a90613124af69ca28f4d46ef6b1026214ade10e6e5a98deb61de76c11cd"
+    },
+    {
+      "path": "cierre_figuras\\figure_data_diagrama_flujo.csv",
+      "bytes": 560,
+      "sha256": "3e63d2774791f10ea1cdf6b3ecc92bbdfb30daf77baee99faf621a1331861712"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿cohort,n,events,events_pct,bmi_missing,definition,use
+full,5109,249,4.87,201,"todas las edades, sin gender = Other",pregunta 3
+adult,4253,247,5.81,181,"≥ 18 años, sin gender = Other",población principal
+age40,2940,241,8.2,145,"≥ 40 años, sin gender = Other",preguntas 4 y 6

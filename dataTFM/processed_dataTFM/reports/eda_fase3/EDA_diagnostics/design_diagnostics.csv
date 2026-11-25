@@ -1,0 +1,3 @@
+﻿model,n,parameters_including_intercept,rank,condition_number,firth_converged,iterations,max_adjusted_score,probability_min,probability_max
+linear,4067,14,14,80.78028971430913,True,10,3.538829473903604e-08,0.0012660569729222534,0.608226307496146
+spline,4067,20,20,59.29259088877031,True,24,9.62271211324417e-09,3.669931708123792e-05,0.5956801992552089

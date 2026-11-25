@@ -1,0 +1,33 @@
+﻿model,term,vif
+linear,"C(gender, Treatment(reference='Female'))[T.Male]",1.022786845186077
+linear,"C(ever_married, Treatment(reference='No'))[T.Yes]",1.2744897824517003
+linear,"C(work_type, Treatment(reference='Private'))[T.Govt_job]",1.054780189930449
+linear,"C(work_type, Treatment(reference='Private'))[T.Self-employed]",1.1510673047310485
+linear,"C(Residence_type, Treatment(reference='Rural'))[T.Urban]",1.001902053511827
+linear,"C(smoking_status, Treatment(reference='never smoked'))[T.Unknown]",1.1941424744387046
+linear,"C(smoking_status, Treatment(reference='never smoked'))[T.formerly smoked]",1.2168623592604153
+linear,"C(smoking_status, Treatment(reference='never smoked'))[T.smokes]",1.1822376796982237
+linear,age10,1.580752859528784
+linear,glucose10,1.106136157399128
+linear,bmi5,1.0499679010549245
+linear,hypertension,1.1032905012714924
+linear,heart_disease,1.1027098731407394
+spline,"C(gender, Treatment(reference='Female'))[T.Male]",1.0560378565626307
+spline,"C(ever_married, Treatment(reference='No'))[T.Yes]",1.5596514215743091
+spline,"C(work_type, Treatment(reference='Private'))[T.Govt_job]",1.06697229806264
+spline,"C(work_type, Treatment(reference='Private'))[T.Self-employed]",1.1576001477947864
+spline,"C(Residence_type, Treatment(reference='Rural'))[T.Urban]",1.0036092237413234
+spline,"C(smoking_status, Treatment(reference='never smoked'))[T.Unknown]",1.196281342337887
+spline,"C(smoking_status, Treatment(reference='never smoked'))[T.formerly smoked]",1.2213105818559142
+spline,"C(smoking_status, Treatment(reference='never smoked'))[T.smokes]",1.1888434281439895
+spline,"cr(age10, df=3, constraints='center')[0]",1.8641613428570472
+spline,"cr(age10, df=3, constraints='center')[1]",2.189090495898956
+spline,"cr(age10, df=3, constraints='center')[2]",1.3867422512838332
+spline,"cr(glucose10, df=3, constraints='center')[0]",2.824066069107203
+spline,"cr(glucose10, df=3, constraints='center')[1]",2.516977632201033
+spline,"cr(glucose10, df=3, constraints='center')[2]",1.4338745124168528
+spline,"cr(bmi5, df=3, constraints='center')[0]",1.625485428177748
+spline,"cr(bmi5, df=3, constraints='center')[1]",1.5562307743956012
+spline,"cr(bmi5, df=3, constraints='center')[2]",1.2328018825777085
+spline,hypertension,1.1081520831186333
+spline,heart_disease,1.1160006821188535

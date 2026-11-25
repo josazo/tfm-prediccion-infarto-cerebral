@@ -1,0 +1,9 @@
+{
+  "model": "ordinary_logistic_complete_linear",
+  "fit_completed": true,
+  "converged": true,
+  "max_abs_coef": 7.838765540028765,
+  "max_se": 0.6273513436796374,
+  "all_finite": true,
+  "warnings": []
+}

@@ -1,0 +1,91 @@
+{
+  "module_version": "1.3.0",
+  "module_sha256": "3241171fa3751b22023ad2ad212f7ed2c119a2b23213a13a7769ed042ecf1462",
+  "source_sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+  "python": "3.14.5",
+  "versions": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "scipy": "1.18.1"
+  },
+  "audit_status": "adult_csv_verified_equal_to_original_filter",
+  "cohorts": [
+    {
+      "cohort": "full",
+      "n": 5109,
+      "positive_n": 249,
+      "positive_pct": 4.873752201996477,
+      "bmi_missing_n": 201
+    },
+    {
+      "cohort": "adult",
+      "n": 4253,
+      "positive_n": 247,
+      "positive_pct": 5.807665177521749,
+      "bmi_missing_n": 181
+    },
+    {
+      "cohort": "age40",
+      "n": 2940,
+      "positive_n": 241,
+      "positive_pct": 8.197278911564625,
+      "bmi_missing_n": 145
+    }
+  ],
+  "checks": [
+    {
+      "check": "median_learned_only_from_training",
+      "status": "passed"
+    },
+    {
+      "check": "test_rows_unchanged",
+      "status": "passed"
+    },
+    {
+      "check": "logistic_splines_True",
+      "status": "passed"
+    },
+    {
+      "check": "rf_splines_False",
+      "status": "passed"
+    },
+    {
+      "check": "boosting_splines_False",
+      "status": "passed"
+    },
+    {
+      "check": "multiple_imputation_two_draws",
+      "status": "passed"
+    },
+    {
+      "check": "smotenc_training_only",
+      "status": "passed"
+    }
+  ],
+  "files": {
+    "dataTFM\\processed_dataTFM\\preprocessing\\code\\tfm_preprocessing.py": "3241171fa3751b22023ad2ad212f7ed2c119a2b23213a13a7769ed042ecf1462",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_eda_unimputed.csv": "0d9127551463827462230cbb29b2483e9403270d211dc158f2720de309934eb0",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_traceability.csv": "27f79d9b6a8932394828bc3e456e553919b9abe415e83b9ba1120fe46e448301",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\X_adult_unimputed.csv": "bdb54ebd881e9560e3344e90609760b632329c26be50e11bd01d0a07abb38b6c",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\y_adult.csv": "2e04d40c742f5c41d701f5d1add5be1cf7c94700f7ab9436bb74fb8ebc863484",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\age40_eda_unimputed.csv": "6a1a9b22f68951a93fd7a4186ca4f198be6490fafae5540c97ff5b843d33cc09",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\age40_traceability.csv": "97cf6e99150b7adc344dbfde19bba2b2043055331b6794ab93e94ccd6fd6fef7",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\X_age40_unimputed.csv": "989bc77e5a3d9f1e94e86de2092f466bd6ce5b0550173de51ce2245b044fc888",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\y_age40.csv": "151e80f2fe0026f899fa2fb465b1bd30bdb08f81516c5b5a2e8f811109b310db",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\full_eda_unimputed.csv": "ca6f958868a68f93f4561ea05d1ad64b4962cd0b1e897c1235a3fe37036bec0b",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\full_traceability.csv": "5aea670055388bcd2a20d43ae45293eea69291f873c10fd37f1d8aa89ccbf20c",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\X_full_unimputed.csv": "5265f8cbe98061dfa10783a62ec9143f0b48cd0b83aa4d0dc0c0bc72b47407c2",
+    "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\y_full.csv": "cb380e557c1617cdebc5f38ef92c463e821edbd2067a8bf882eb93e830f76c3f",
+    "dataTFM\\processed_dataTFM\\preprocessing\\recipes.json": "77f1337e5bc7e922d4fd06ed98e1f4837128ee685ba2e02fc3413899cdf98cc3",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_fold_membership.csv": "cb88d8b3e762cdfbd4662f93eacb122a7d8e51533a295a2b0e1c72e68b7327bd",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_nested_splits.json": "93c812f3cea8b45a203964e448b5aae9df38c7144eef213d26d5ad470c46e2c6",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\age40_fold_membership.csv": "6a0fc5006d755853afb77bf907eb5b0f04f527749887139a25ee0cc50c5d4128",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\age40_nested_splits.json": "aeff0c8f7b7f20560ab78b64e8135db7089952bc149851455d2e3feaed6a2890",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\full_fold_membership.csv": "41536ae2f6100331316841fc7e9c88d3761d2c0e7bf936556eab633dea0b352d",
+    "dataTFM\\processed_dataTFM\\preprocessing\\splits\\full_nested_splits.json": "72c4dec8503d5f544f25b927951fba18b00477b9da687806d31d50cdeab1fa3e"
+  },
+  "fitted_global_objects": false,
+  "id_is_predictor": false
+}

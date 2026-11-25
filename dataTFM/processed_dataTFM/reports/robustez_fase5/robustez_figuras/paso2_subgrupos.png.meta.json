@@ -1,0 +1,3 @@
+{
+  "caption": "Calibración global (E/O) y AUROC por subgrupo, predicciones OOF de adultos. AUROC solo con ≥ 10 eventos. IC 95 % bootstrap estratificado."
+}

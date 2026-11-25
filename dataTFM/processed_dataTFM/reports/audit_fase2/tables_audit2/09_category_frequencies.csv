@@ -1,0 +1,44 @@
+population,variable,category,is_missing,n,pct
+full,gender,Male,False,2115,41.3894324853229
+full,gender,Female,False,2994,58.590998043052835
+full,gender,Other,False,1,0.019569471624266144
+full,hypertension,0,False,4612,90.25440313111547
+full,hypertension,1,False,498,9.74559686888454
+full,heart_disease,1,False,276,5.401174168297456
+full,heart_disease,0,False,4834,94.59882583170254
+full,ever_married,Yes,False,3353,65.61643835616438
+full,ever_married,No,False,1757,34.38356164383562
+full,work_type,Private,False,2925,57.240704500978474
+full,work_type,Self-employed,False,819,16.027397260273972
+full,work_type,Govt_job,False,657,12.857142857142858
+full,work_type,children,False,687,13.444227005870841
+full,work_type,Never_worked,False,22,0.43052837573385516
+full,Residence_type,Urban,False,2596,50.80234833659491
+full,Residence_type,Rural,False,2514,49.19765166340509
+full,smoking_status,formerly smoked,False,885,17.31898238747554
+full,smoking_status,never smoked,False,1892,37.025440313111545
+full,smoking_status,smokes,False,789,15.440313111545988
+full,smoking_status,Unknown,False,1544,30.21526418786693
+full,stroke,1,False,249,4.87279843444227
+full,stroke,0,False,4861,95.12720156555773
+adult,gender,Male,False,1677,39.421720733427364
+adult,gender,Female,False,2576,60.554771979313585
+adult,gender,Other,False,1,0.023507287259050307
+adult,hypertension,0,False,3757,88.316878232252
+adult,hypertension,1,False,497,11.683121767748002
+adult,heart_disease,1,False,275,6.464503996238834
+adult,heart_disease,0,False,3979,93.53549600376117
+adult,ever_married,Yes,False,3353,78.81993417959568
+adult,ever_married,No,False,901,21.180065820404327
+adult,work_type,Private,False,2791,65.6088387400094
+adult,work_type,Self-employed,False,807,18.970380818053595
+adult,work_type,Govt_job,False,651,15.30324400564175
+adult,work_type,Never_worked,False,5,0.11753643629525153
+adult,Residence_type,Urban,False,2169,50.987306064880116
+adult,Residence_type,Rural,False,2085,49.012693935119884
+adult,smoking_status,formerly smoked,False,860,20.21626704278326
+adult,smoking_status,never smoked,False,1752,41.18476727785614
+adult,smoking_status,smokes,False,780,18.33568406205924
+adult,smoking_status,Unknown,False,862,20.263281617301363
+adult,stroke,1,False,247,5.806299952985426
+adult,stroke,0,False,4007,94.19370004701457

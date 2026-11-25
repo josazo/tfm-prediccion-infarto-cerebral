@@ -1,0 +1,417 @@
+{
+  "timestamp_utc": "2026-11-24T09:34:47.746971+00:00",
+  "status": "completed",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "sources": [
+    {
+      "role": "original",
+      "path": "dataTFM\\stroke.csv",
+      "bytes": 316971,
+      "sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\X_adult_unimputed.csv",
+      "bytes": 246427,
+      "sha256": "bdb54ebd881e9560e3344e90609760b632329c26be50e11bd01d0a07abb38b6c",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\y_adult.csv",
+      "bytes": 12767,
+      "sha256": "2e04d40c742f5c41d701f5d1add5be1cf7c94700f7ab9436bb74fb8ebc863484",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_traceability.csv",
+      "bytes": 49290,
+      "sha256": "27f79d9b6a8932394828bc3e456e553919b9abe415e83b9ba1120fe46e448301",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_splits",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_nested_splits.json",
+      "bytes": 605750,
+      "sha256": "93c812f3cea8b45a203964e448b5aae9df38c7144eef213d26d5ad470c46e2c6",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_membership",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_fold_membership.csv",
+      "bytes": 57807,
+      "sha256": "cb88d8b3e762cdfbd4662f93eacb122a7d8e51533a295a2b0e1c72e68b7327bd",
+      "matches_reference": true
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "parameters": {
+    "seed": 42,
+    "alpha": 0.05,
+    "n_bootstrap": 2000,
+    "cohort": "adult",
+    "feature_set": "all",
+    "tuning_metric": "neg_log_loss",
+    "sensitivity_tuning_metric": "average_precision",
+    "illustrative_thresholds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "grids": {
+      "null_prevalence": {},
+      "logit_spline_l2": {
+        "model__C": [
+          "0.001",
+          "0.0031622776601683794",
+          "0.01",
+          "0.03162277660168379",
+          "0.1",
+          "0.31622776601683794",
+          "1.0",
+          "3.1622776601683795",
+          "10.0"
+        ]
+      },
+      "elastic_net": {
+        "model__C": [
+          "0.001",
+          "0.004641588833612777",
+          "0.021544346900318832",
+          "0.1",
+          "0.46415888336127775",
+          "2.154434690031882",
+          "10.0"
+        ],
+        "model__l1_ratio": [
+          "0.1",
+          "0.25",
+          "0.5",
+          "0.75",
+          "1.0"
+        ]
+      },
+      "random_forest": {
+        "model__min_samples_leaf": [
+          "20",
+          "40",
+          "80",
+          "160"
+        ],
+        "model__max_features": [
+          "sqrt",
+          "0.5"
+        ]
+      },
+      "hist_gb": {
+        "model__learning_rate": [
+          "0.01",
+          "0.03",
+          "0.1"
+        ],
+        "model__max_leaf_nodes": [
+          "2",
+          "4",
+          "8"
+        ],
+        "model__min_samples_leaf": [
+          "50",
+          "100",
+          "200"
+        ]
+      }
+    }
+  },
+  "protocol_deviations": [
+    "Análisis secundario (D20): el principal es protocolo_modelado_TFM.ipynb (recipes.json 1.3.0).",
+    "Modelo principal fijado de antemano (logística con splines y L2), sin selección por la regla de 1 EE (D03, D13).",
+    "Nudos de splines por cuantiles en lugar de equiespaciados (D14).",
+    "Rejillas propias, ampliadas tras detectar óptimos internos en el borde en una ejecución preliminar (D12, D15).",
+    "Beneficio neto en los tres umbrales como lectura descriptiva; curva de decisión retirada (D11, D16).",
+    "Sensibilidad con average_precision, criterio de la planificación anterior a D03 (sección 11)."
+  ],
+  "limitations": [
+    "Validación interna sin cohorte externa.",
+    "Estado registrado sin fecha índice: no es predicción de riesgo futuro.",
+    "IC bootstrap condicionados a las predicciones OOF; una sola repetición de CV 5 × 5.",
+    "Comparaciones entre modelos exploratorias, sin ajuste por multiplicidad."
+  ],
+  "outputs": [
+    {
+      "path": "modeling_tablas\\ajuste_por_pliegue.csv",
+      "bytes": 3380,
+      "sha256": "3415f1464e0daacc323283e6253620b78756462076228f1fc9f35a08d5640c49"
+    },
+    {
+      "path": "modeling_tablas\\ajuste_por_pliegue_sensibilidad_ap.csv",
+      "bytes": 3533,
+      "sha256": "18cd5e4fccd9d32ce59830a2a524c12788dbdd851b6a5db17eb524733e22affe"
+    },
+    {
+      "path": "modeling_tablas\\coeficientes_modelos_lineales_finales.csv",
+      "bytes": 3496,
+      "sha256": "ad1116f952cad256e5a71021babb0a8059feb7641c78d92654440b1a47993b8c"
+    },
+    {
+      "path": "modeling_tablas\\comparacion_apareada.csv",
+      "bytes": 2089,
+      "sha256": "1d57a9528ec485b07a0821d2861dbaf5cdefea79a90a0bc6cfde1118fda0e441"
+    },
+    {
+      "path": "modeling_tablas\\especificacion_modelos.csv",
+      "bytes": 812,
+      "sha256": "bf01a9b8fcf8d2c7d5cfc65da142573e793b35704475b5119262e38f9549eed2"
+    },
+    {
+      "path": "modeling_tablas\\hiperparametros_modelos_finales.csv",
+      "bytes": 462,
+      "sha256": "31afa4e341c6564dfe26177372f13d0e15441ac067dc8365a7658f6c9f02634a"
+    },
+    {
+      "path": "modeling_tablas\\hiperparametros_por_pliegue.csv",
+      "bytes": 2419,
+      "sha256": "b6c9221ea15e86a9fe9436ca675c47d7dba8dd4cc1b0a5dd5f12b68843c6d143"
+    },
+    {
+      "path": "modeling_tablas\\metricas_umbrales_ilustrativos.csv",
+      "bytes": 5873,
+      "sha256": "ccd9cbebb8407e62e30b9b8746d43ab5ea5ef48bab4ed05d78aaf51dcf6bf826"
+    },
+    {
+      "path": "modeling_tablas\\rendimiento_agregado.csv",
+      "bytes": 2644,
+      "sha256": "c3cc9a68b17555c0303128fced9ee94de5090cf78594ea7a002642dcda688430"
+    },
+    {
+      "path": "modeling_tablas\\rendimiento_por_pliegue.csv",
+      "bytes": 5038,
+      "sha256": "76aa484327cadc2a1d1f27fd712f692e4d1497ff86f18c249f23d835f2e6d485"
+    },
+    {
+      "path": "modeling_tablas\\rendimiento_por_pliegue_resumen.csv",
+      "bytes": 1415,
+      "sha256": "c93444417e136ef2981cca450fdb273cd0c94cc58ee86e9ad8bea6707c06d946"
+    },
+    {
+      "path": "modeling_tablas\\sensibilidad_criterio_ajuste.csv",
+      "bytes": 1392,
+      "sha256": "ab8a4ffa0731dcc10a4314c051450fa9aaa6a163c5f7f8ae428f2114941f86c7"
+    },
+    {
+      "path": "modeling_figuras\\calibracion_oof.png",
+      "bytes": 116000,
+      "sha256": "bf03902316ff78216fb4c15e04df32b44c99d63647fb52888a69c32115ed94cf"
+    },
+    {
+      "path": "modeling_figuras\\calibracion_oof.png.meta.json",
+      "bytes": 205,
+      "sha256": "a536790f10a5576db5a705fef8490e5074a6f390b92ed811a4b65482b4943381"
+    },
+    {
+      "path": "modeling_figuras\\efectos_parciales_modelos_finales.png",
+      "bytes": 87892,
+      "sha256": "903ab0b709ebac6ef919468ebf4f73fa977e89797d251653ac9162b00e4558ed"
+    },
+    {
+      "path": "modeling_figuras\\efectos_parciales_modelos_finales.png.meta.json",
+      "bytes": 219,
+      "sha256": "930d3afd0cb8ec9e22a4883dfa867375f72d2dc48286c9acd956cf2edd7745a5"
+    },
+    {
+      "path": "modeling_figuras\\figure_data_calibracion_oof.csv",
+      "bytes": 2423,
+      "sha256": "da7ab230feaf73c6982bbbea69128de25ef1be1b96e9ce818c568c70bbd74fc0"
+    },
+    {
+      "path": "modeling_figuras\\figure_data_efectos_parciales_modelos_finales.csv",
+      "bytes": 54245,
+      "sha256": "96d961ebe2712fdacc5ba9183d2982cdef750e220dff65a252fb54fb1836d37b"
+    },
+    {
+      "path": "modeling_figuras\\figure_data_roc_pr_oof.csv",
+      "bytes": 970136,
+      "sha256": "c9c065c7c901478e0a3093bf02d08da9d7a3b8a394abba300793d978f4a62a20"
+    },
+    {
+      "path": "modeling_figuras\\roc_pr_oof.png",
+      "bytes": 154373,
+      "sha256": "3135809a03e4c718a2286309356c113352e17d015d9b1d418fd606f150e528a1"
+    },
+    {
+      "path": "modeling_figuras\\roc_pr_oof.png.meta.json",
+      "bytes": 167,
+      "sha256": "b0ce8acdc449e02b11b3fd3193dcf7be70fd39b2d17f3a168536d9201f178316"
+    },
+    {
+      "path": "predicciones\\oof_adult_all_average_precision.csv",
+      "bytes": 499882,
+      "sha256": "a7d9e0da3319da03e1fc50be8471e4c70d06288c78bdb27466031d22632e132a"
+    },
+    {
+      "path": "predicciones\\oof_adult_all_neg_log_loss.csv",
+      "bytes": 500404,
+      "sha256": "0fcff8983dbbc25ee3d47bdb487b019306243275e25b29970191c683da20d3d4"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\elastic_net_fold0.joblib",
+      "bytes": 1997,
+      "sha256": "6d384f9233c43dc20f783273c795002f97011d5839aad902c9e7e2d7d0f1b451"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\elastic_net_fold1.joblib",
+      "bytes": 2025,
+      "sha256": "74d03e4be2463e1250b09654398253ae943cd20eb48e806c494b5c9c95f0adcd"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\elastic_net_fold2.joblib",
+      "bytes": 2129,
+      "sha256": "e7a98973542b96830c54629e47879d6fe1fd19e8e1e62b79f668632d4932cf87"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\elastic_net_fold3.joblib",
+      "bytes": 1985,
+      "sha256": "a9fb8c00250e1a3db6a6bcf87992e431ac96ded39c833b30e4acac688a00b6ea"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\elastic_net_fold4.joblib",
+      "bytes": 2153,
+      "sha256": "1da0e068c8ab6e1fd1be1c7961b29411bcab532f21dd7d803d68e37152ebd816"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\hist_gb_fold0.joblib",
+      "bytes": 73545,
+      "sha256": "eb4278c0fd75dfee38899f9ab8425089fc90dd88c26dc96f047162387065a9bd"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\hist_gb_fold1.joblib",
+      "bytes": 18614,
+      "sha256": "2acb45511b24d1307c0b5dcba6647a75d89bfe5a2c8ba5837a3a15883d176ad1"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\hist_gb_fold2.joblib",
+      "bytes": 65609,
+      "sha256": "ece23d8bcaa903c262cdb80e8ab2470538ddf88215a0eaa582feea5d79a3d521"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\hist_gb_fold3.joblib",
+      "bytes": 53377,
+      "sha256": "cdba66833e76113b0e5dc9741415af36d6f15a79aa9963a16c161b8f427bac93"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\hist_gb_fold4.joblib",
+      "bytes": 12491,
+      "sha256": "e4d1786f601d01c403838d97325a84c7a2fb274ba306bdf398fb640761dba0b7"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold0.joblib",
+      "bytes": 3075,
+      "sha256": "b19362d993d46d6de406dea0619d755984179ddfe50ee24560f94e852a8816a3"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold1.joblib",
+      "bytes": 3066,
+      "sha256": "5bf26def77d1be171e47e70758b2456ee83bd63a9f1be4dd1b419e075d49173d"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold2.joblib",
+      "bytes": 3079,
+      "sha256": "a7700d0b40a7ea3bb4f8c539e2a8046f85c7c568c056b508e907f2acf1e19a60"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold3.joblib",
+      "bytes": 3085,
+      "sha256": "2293b3ace73d912924ebe1b1b118c1d79d5cfd0be1379c844851c7d125469029"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold4.joblib",
+      "bytes": 3083,
+      "sha256": "344a1203cd45aebc8340d41fec8296f03bd5e52782c1c8f6dd065f449b337bf3"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\null_prevalence_fold0.joblib",
+      "bytes": 1583,
+      "sha256": "683ce5d7214a7c7783875c4a654cda233d1ae1951601b7fe4740813d9feac688"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\null_prevalence_fold1.joblib",
+      "bytes": 1589,
+      "sha256": "ea0ab7c02d4e44542833fbb76a5cd4ae37835741c4c5ba5f748be471a4e1f41f"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\null_prevalence_fold2.joblib",
+      "bytes": 1592,
+      "sha256": "e22bc1356d1a4ec92671a1d9a46cf298db46ef440e18d4d4f909b7d19b18a273"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\null_prevalence_fold3.joblib",
+      "bytes": 1586,
+      "sha256": "808fcdc3c6dfabcf310b283020dcd3cf1544ea69410f4c565266b80d2b605c89"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\null_prevalence_fold4.joblib",
+      "bytes": 1596,
+      "sha256": "077091f4ce6e1025ada9653da966bdf15dfe3c12e50b9a43d13e98d3a503ecb5"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\random_forest_fold0.joblib",
+      "bytes": 293244,
+      "sha256": "91eeec5609b565d838f82003933babd35419e445bde4cd23f5d87a7c0ff95943"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\random_forest_fold1.joblib",
+      "bytes": 297897,
+      "sha256": "d7568d1b748ca7c9e394f22fde29a32a88ebbba96ef5abe9acafa5c26f8aa2b2"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\random_forest_fold2.joblib",
+      "bytes": 478544,
+      "sha256": "703b75acfc39757e5f4624cf681916f4983ecf332090627c849dbd3bf3e69ed5"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\random_forest_fold3.joblib",
+      "bytes": 486579,
+      "sha256": "1359da1330529018c47c1e1cd1cd4226476f8259f889eb852dc93d96b928a2fb"
+    },
+    {
+      "path": "modelos\\adult_all_neg_log_loss\\random_forest_fold4.joblib",
+      "bytes": 292329,
+      "sha256": "9ea6cca7bccd8aef890bef8da33deabbebc0aa3e6345e725439148d5364d947e"
+    },
+    {
+      "path": "modelos\\final_adult_all\\elastic_net.joblib",
+      "bytes": 2059,
+      "sha256": "593770af6c8c802d1e4c7aadc1f0af990552332be84ed2e0f14d92305f438ca2"
+    },
+    {
+      "path": "modelos\\final_adult_all\\hist_gb.joblib",
+      "bytes": 42958,
+      "sha256": "52993ca2c955a8286de3d5732839dd66021622e984e3bba6b00653ba4b6aa0f5"
+    },
+    {
+      "path": "modelos\\final_adult_all\\logit_spline_l2.joblib",
+      "bytes": 3082,
+      "sha256": "a9f52cc868abc53db029fec75a6a18d0fcd55d0f6acae8ad539f86b35e77ec52"
+    },
+    {
+      "path": "modelos\\final_adult_all\\null_prevalence.joblib",
+      "bytes": 1582,
+      "sha256": "6e680436602717d3813c3ad95648e5e595807ff3c2695c2446610b8dfeb9850b"
+    },
+    {
+      "path": "modelos\\final_adult_all\\random_forest.joblib",
+      "bytes": 374013,
+      "sha256": "cde47b58aff2642bd1c88840b1835f01645cc31239a781831adb5025b5bd6460"
+    }
+  ]
+}

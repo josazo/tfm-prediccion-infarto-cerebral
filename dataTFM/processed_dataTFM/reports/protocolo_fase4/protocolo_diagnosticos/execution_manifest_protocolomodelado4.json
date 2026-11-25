@@ -1,0 +1,541 @@
+{
+  "timestamp_utc": "2026-11-24T09:21:38.719137+00:00",
+  "status": "completed",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "sources": [
+    {
+      "role": "original",
+      "path": "dataTFM\\stroke.csv",
+      "bytes": 316971,
+      "sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+      "matches_reference": true
+    },
+    {
+      "role": "preprocess_manifest",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\manifest.json",
+      "bytes": 4690,
+      "sha256": "b2a3ef456b7bf2940e5ee4b8b34843fa01ec7922f962af31dc850642a9b5e631",
+      "matches_reference": null
+    },
+    {
+      "role": "module",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\code\\tfm_preprocessing.py",
+      "bytes": 20959,
+      "sha256": "3241171fa3751b22023ad2ad212f7ed2c119a2b23213a13a7769ed042ecf1462",
+      "matches_reference": true
+    },
+    {
+      "role": "recipes",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\recipes.json",
+      "bytes": 9897,
+      "sha256": "77f1337e5bc7e922d4fd06ed98e1f4837128ee685ba2e02fc3413899cdf98cc3",
+      "matches_reference": true
+    },
+    {
+      "role": "full_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\X_full_unimputed.csv",
+      "bytes": 292411,
+      "sha256": "5265f8cbe98061dfa10783a62ec9143f0b48cd0b83aa4d0dc0c0bc72b47407c2",
+      "matches_reference": true
+    },
+    {
+      "role": "full_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\y_full.csv",
+      "bytes": 15335,
+      "sha256": "cb380e557c1617cdebc5f38ef92c463e821edbd2067a8bf882eb93e830f76c3f",
+      "matches_reference": true
+    },
+    {
+      "role": "full_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\full\\full_traceability.csv",
+      "bytes": 59415,
+      "sha256": "5aea670055388bcd2a20d43ae45293eea69291f873c10fd37f1d8aa89ccbf20c",
+      "matches_reference": true
+    },
+    {
+      "role": "full_splits",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\full_nested_splits.json",
+      "bytes": 734150,
+      "sha256": "72c4dec8503d5f544f25b927951fba18b00477b9da687806d31d50cdeab1fa3e",
+      "matches_reference": true
+    },
+    {
+      "role": "full_membership",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\full_fold_membership.csv",
+      "bytes": 69644,
+      "sha256": "41536ae2f6100331316841fc7e9c88d3761d2c0e7bf936556eab633dea0b352d",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\X_adult_unimputed.csv",
+      "bytes": 246427,
+      "sha256": "bdb54ebd881e9560e3344e90609760b632329c26be50e11bd01d0a07abb38b6c",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\y_adult.csv",
+      "bytes": 12767,
+      "sha256": "2e04d40c742f5c41d701f5d1add5be1cf7c94700f7ab9436bb74fb8ebc863484",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_traceability.csv",
+      "bytes": 49290,
+      "sha256": "27f79d9b6a8932394828bc3e456e553919b9abe415e83b9ba1120fe46e448301",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_splits",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_nested_splits.json",
+      "bytes": 605750,
+      "sha256": "93c812f3cea8b45a203964e448b5aae9df38c7144eef213d26d5ad470c46e2c6",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_membership",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_fold_membership.csv",
+      "bytes": 57807,
+      "sha256": "cb88d8b3e762cdfbd4662f93eacb122a7d8e51533a295a2b0e1c72e68b7327bd",
+      "matches_reference": true
+    },
+    {
+      "role": "age40_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\X_age40_unimputed.csv",
+      "bytes": 172266,
+      "sha256": "989bc77e5a3d9f1e94e86de2092f466bd6ce5b0550173de51ce2245b044fc888",
+      "matches_reference": true
+    },
+    {
+      "role": "age40_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\y_age40.csv",
+      "bytes": 8828,
+      "sha256": "151e80f2fe0026f899fa2fb465b1bd30bdb08f81516c5b5a2e8f811109b310db",
+      "matches_reference": true
+    },
+    {
+      "role": "age40_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\age40\\age40_traceability.csv",
+      "bytes": 33735,
+      "sha256": "97cf6e99150b7adc344dbfde19bba2b2043055331b6794ab93e94ccd6fd6fef7",
+      "matches_reference": true
+    },
+    {
+      "role": "age40_splits",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\age40_nested_splits.json",
+      "bytes": 408800,
+      "sha256": "aeff0c8f7b7f20560ab78b64e8135db7089952bc149851455d2e3feaed6a2890",
+      "matches_reference": true
+    },
+    {
+      "role": "age40_membership",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\age40_fold_membership.csv",
+      "bytes": 39626,
+      "sha256": "6a0fc5006d755853afb77bf907eb5b0f04f527749887139a25ee0cc50c5d4128",
+      "matches_reference": true
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "protocol": {
+    "fixed_utc": "2026-11-24T09:18:59.228571+00:00",
+    "recipes_json_sha256": "77f1337e5bc7e922d4fd06ed98e1f4837128ee685ba2e02fc3413899cdf98cc3",
+    "module_sha256": "3241171fa3751b22023ad2ad212f7ed2c119a2b23213a13a7769ed042ecf1462",
+    "selection_rule": {
+      "fixed_on": "2026-11-10",
+      "fixed_before_outer_evaluation": true,
+      "primary_metric": "log_loss",
+      "primary_metric_sklearn_scoring": "neg_log_loss",
+      "primary_metric_scope": "media de los 5 pliegues internos de cada pliegue externo",
+      "tie_rule": "one_standard_error",
+      "tie_rule_detail": "Entre las recetas elegibles cuya log-loss interna media no supere la mejor en más de 1 error estándar (DE entre pliegues internos / sqrt(5)), se elige la de menor complexity_rank; si empatan en rango, la de menor log-loss.",
+      "hyperparameter_rule": "misma métrica primaria (neg_log_loss) dentro de los pliegues internos",
+      "hyperparameter_grids": {
+        "null": {},
+        "logistic_median": {
+          "model__C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "logistic_elasticnet": {
+          "model__C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "model__l1_ratio": [
+            0.25,
+            0.5,
+            0.75,
+            1.0
+          ]
+        },
+        "logistic_multiple": {},
+        "logistic_splines": {
+          "model__C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "random_forest": {
+          "model__min_samples_leaf": [
+            5,
+            20,
+            50
+          ],
+          "model__max_features": [
+            "sqrt",
+            0.5
+          ]
+        },
+        "boosting": {
+          "model__learning_rate": [
+            0.03,
+            0.1
+          ],
+          "model__max_iter": [
+            100,
+            300
+          ],
+          "model__max_leaf_nodes": [
+            7,
+            15
+          ]
+        },
+        "logistic_smotenc": {
+          "model__C": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ]
+        }
+      },
+      "reference_model": "null (prevalencia del entrenamiento): se evalúa siempre y se informa junto a cada receta; no es elegible",
+      "reported_metrics_outer_test": [
+        "log_loss",
+        "brier",
+        "roc_auc",
+        "average_precision",
+        "calibration_intercept",
+        "calibration_slope"
+      ],
+      "calibration_definition": "Regresión logística de y sobre logit(p) en el test externo: pendiente = coeficiente; intercepto = intercepto con logit(p) como offset (calibración en promedio).",
+      "not_selection_criteria": [
+        "average_precision",
+        "umbral de decisión",
+        "sensibilidad a un umbral"
+      ],
+      "smotenc_role": "análisis de sensibilidad; excluido de la selección porque altera la calibración",
+      "comparisons_questions_3_to_6": "Se usa main_recipe con los mismos pliegues; no se re-selecciona receta por población ni por conjunto de variables.",
+      "outer_test_use": "solo estimación final; nunca para elegir receta, hiperparámetros, umbral ni calibración"
+    },
+    "threshold_policy": {
+      "fixed_on": "2026-11-10",
+      "illustrative_thresholds": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "status": "ilustrativos; el proyecto no define uso clínico ni balance de daños y beneficios",
+      "reported_at_each_threshold": [
+        "sensitivity",
+        "specificity",
+        "ppv",
+        "npv",
+        "positive_fraction"
+      ],
+      "not_allowed": [
+        "elegir un umbral con el test externo",
+        "optimizar Youden u otro criterio",
+        "presentar un umbral como recomendación"
+      ],
+      "decision_curve": "no se incluye: requiere un uso definido para fijar el rango de umbrales de daño/beneficio",
+      "note": "VPP y VPN dependen de la prevalencia de cada cohorte (4,9 %, 5,8 %, 8,2 %)"
+    },
+    "paired_comparisons": {
+      "fixed_on": "2026-11-10",
+      "functions": "tfm_preprocessing.outer_fold_predictions + paired_fold_comparison (>= 1.2.0)",
+      "recipe": "main_recipe (logistic_median) con hiperparámetros fijos; sin re-selección",
+      "difference": "B - A en cada pliegue externo, sobre las mismas personas",
+      "interval": "t con corrección de Nadeau-Bengio para K-fold: var = (1/K + 1/(K-1)) s^2, gl = K - 1 = 4",
+      "primary_metric": "log_loss",
+      "secondary_metrics": [
+        "brier",
+        "roc_auc",
+        "calibration_slope"
+      ],
+      "comparisons": [
+        {
+          "question": 3,
+          "A": {
+            "cohort": "full",
+            "feature_set": "all"
+          },
+          "B": {
+            "cohort": "adult",
+            "feature_set": "all"
+          },
+          "evaluated_on": "adultos comunes"
+        },
+        {
+          "question": 4,
+          "A": {
+            "cohort": "adult",
+            "feature_set": "all"
+          },
+          "B": {
+            "cohort": "age40",
+            "feature_set": "all"
+          },
+          "evaluated_on": "personas >= 40 comunes"
+        },
+        {
+          "question": 5,
+          "A": {
+            "cohort": "adult",
+            "feature_set": "age_only"
+          },
+          "B": {
+            "cohort": "adult",
+            "feature_set": "age_social"
+          },
+          "evaluated_on": "adultos"
+        },
+        {
+          "question": 5,
+          "A": {
+            "cohort": "adult",
+            "feature_set": "no_social"
+          },
+          "B": {
+            "cohort": "adult",
+            "feature_set": "all"
+          },
+          "evaluated_on": "adultos"
+        },
+        {
+          "question": 6,
+          "A": {
+            "cohort": "adult",
+            "feature_set": "all"
+          },
+          "B": {
+            "cohort": "adult",
+            "feature_set": "no_social"
+          },
+          "evaluated_on": "adultos"
+        },
+        {
+          "question": 6,
+          "A": {
+            "cohort": "age40",
+            "feature_set": "all"
+          },
+          "B": {
+            "cohort": "age40",
+            "feature_set": "no_social"
+          },
+          "evaluated_on": "personas >= 40"
+        }
+      ],
+      "reference": "cada comparación se acompaña de la log-loss del modelo nulo en las mismas personas",
+      "not_allowed": "comparar métricas de cohortes distintas evaluadas sobre personas distintas; AP y VPP dependen de la prevalencia (4,9 %, 5,8 %, 8,2 %)"
+    },
+    "main_recipe": "logistic_median",
+    "seed": 42,
+    "interpretations_D22": {
+      "one_se": "DE muestral (ddof=1) de las 5 log loss internas de la mejor receta / sqrt(5)",
+      "selection_scope": "regla aplicada en cada pliegue externo; modelo final con los 5 pliegues externos como validación",
+      "paired_fixed_hyperparameters": "valores por defecto de la receta en el módulo (C = 1), vía outer_fold_predictions"
+    },
+    "P01": "cerrado: main_recipe = logistic_median (valor registrado), D21"
+  },
+  "results_key": {
+    "selected_by_fold": [
+      {
+        "outer_fold": 0,
+        "selected_recipe": "logistic_elasticnet",
+        "selected_params": "{\"C\": 0.1, \"l1_ratio\": 1.0}"
+      },
+      {
+        "outer_fold": 1,
+        "selected_recipe": "logistic_elasticnet",
+        "selected_params": "{\"C\": 0.1, \"l1_ratio\": 0.75}"
+      },
+      {
+        "outer_fold": 2,
+        "selected_recipe": "logistic_elasticnet",
+        "selected_params": "{\"C\": 0.1, \"l1_ratio\": 0.25}"
+      },
+      {
+        "outer_fold": 3,
+        "selected_recipe": "logistic_elasticnet",
+        "selected_params": "{\"C\": 0.1, \"l1_ratio\": 1.0}"
+      },
+      {
+        "outer_fold": 4,
+        "selected_recipe": "logistic_median",
+        "selected_params": "{\"C\": 0.1}"
+      }
+    ],
+    "final_recipe": "logistic_elasticnet",
+    "final_params": "{\"C\": 0.1, \"l1_ratio\": 0.75}"
+  },
+  "secondary_analyses": [
+    "entrenamiento_modelos_TFM.ipynb",
+    "robustez_modelo_TFM.ipynb",
+    "contraste_robustez_TFM.ipynb"
+  ],
+  "limitations": [
+    "Validación interna en una sola fuente pública; sin cohorte externa.",
+    "Estado registrado sin fecha índice: no es predicción de riesgo futuro.",
+    "Protocolo ejecutado después de conocer los resultados de las fases 4-5 (fijado antes, el 10-11-2026).",
+    "Una sola repetición de validación cruzada 5 × 5: IC de Nadeau-Bengio con 4 gl.",
+    "Comparaciones de la pregunta 7 exploratorias, sin ajuste por multiplicidad."
+  ],
+  "outputs": [
+    {
+      "path": "protocolo_tablas\\cohortes.csv",
+      "bytes": 258,
+      "sha256": "8a4f90355ea3f561dc56097490bec59da012b5705b826ee6970d17a24ddba798"
+    },
+    {
+      "path": "protocolo_tablas\\comparacion_recetas_vs_main.csv",
+      "bytes": 5912,
+      "sha256": "b36ad51d441e6e8944b26c0a69d5a30867662642e5e1b96ea1ea378a6f26d367"
+    },
+    {
+      "path": "protocolo_tablas\\comparaciones_preguntas_3_6.csv",
+      "bytes": 6545,
+      "sha256": "ae0d9f271cde24874cea46971fb52e9e0a7bb264769fc08cbef934ae1caa1754"
+    },
+    {
+      "path": "protocolo_tablas\\comparaciones_preguntas_3_6_por_pliegue.csv",
+      "bytes": 8851,
+      "sha256": "9fb6fb6c3d67df1005b7ce59e9522cb37ab97721f515da85cdd7eb6e2ba98d6a"
+    },
+    {
+      "path": "protocolo_tablas\\metricas_umbrales_ilustrativos.csv",
+      "bytes": 7311,
+      "sha256": "f80f619b642d96a43a57e009b4ccfd9c67aaf13c2018b93dec42389fa585ac70"
+    },
+    {
+      "path": "protocolo_tablas\\recetas_protocolo.csv",
+      "bytes": 941,
+      "sha256": "a45630c97f0dc292b6bd759a8e6d6d998bbf0cade4086baa22b05a83f840fa22"
+    },
+    {
+      "path": "protocolo_tablas\\regla_1ee_por_pliegue.csv",
+      "bytes": 1129,
+      "sha256": "167e501354223bdb5adbe497a694e8604c5f638e3173675fc0368aca7f9f0e4d"
+    },
+    {
+      "path": "protocolo_tablas\\rendimiento_agregado.csv",
+      "bytes": 1670,
+      "sha256": "2a457548a0c9851a6784f141a90de005ec53be8b72c2eedb74ec5cc609d5c01a"
+    },
+    {
+      "path": "protocolo_tablas\\rendimiento_por_pliegue.csv",
+      "bytes": 6391,
+      "sha256": "f7cff8891de45036700bf36fadaa461f199542d106f2a9e48c67c952f8dc0ef0"
+    },
+    {
+      "path": "protocolo_tablas\\rendimiento_por_pliegue_resumen.csv",
+      "bytes": 2486,
+      "sha256": "ad50fa7fd88eeb8ac810e79e4824f23cb42f1ca5541fb862a3a3543299dd1b17"
+    },
+    {
+      "path": "protocolo_tablas\\seleccion_interna_por_pliegue.csv",
+      "bytes": 6707,
+      "sha256": "84e89f26246680776d99e9536cdd921fc0276beced37ded1a98a64757498a3b5"
+    },
+    {
+      "path": "protocolo_tablas\\seleccion_modelo_final.csv",
+      "bytes": 1263,
+      "sha256": "03c9c926ce9db7e4461ce7f001bf30ca5a769225c35da3cf6848497c6b2e117e"
+    },
+    {
+      "path": "protocolo_figuras\\calibracion_protocolo.png",
+      "bytes": 100243,
+      "sha256": "f27c71af06c988036bfa4a3b067c17fff7b3351f566cad2bc371e82b48d9434e"
+    },
+    {
+      "path": "protocolo_figuras\\calibracion_protocolo.png.meta.json",
+      "bytes": 156,
+      "sha256": "24b3d88787aa516fbc75c563c01a5256caab98b791894e9f9e0d401d93da4da0"
+    },
+    {
+      "path": "protocolo_figuras\\comparaciones_preguntas_3_6.png",
+      "bytes": 44245,
+      "sha256": "c2e676e912b85c50a7ab636d964385255947a0a413dc0379cb43a7940fe4c0b8"
+    },
+    {
+      "path": "protocolo_figuras\\comparaciones_preguntas_3_6.png.meta.json",
+      "bytes": 209,
+      "sha256": "2d59b059ea79b0b10fa43b0ae4a8dc6d2c46e4dabcd3bb789adb24720d0e7f30"
+    },
+    {
+      "path": "protocolo_figuras\\figure_data_calibracion_protocolo.csv",
+      "bytes": 2292,
+      "sha256": "0d27eb42d888a9e9a2bde80afba2d21d4789fd015b2d8acd34b02ac13845579e"
+    },
+    {
+      "path": "protocolo_figuras\\figure_data_comparaciones_preguntas_3_6.csv",
+      "bytes": 3307,
+      "sha256": "343b4980ca26b13c13b6a2ffc126612d00335321dc6fa97951422ecf063f2fe6"
+    },
+    {
+      "path": "protocolo_figuras\\figure_data_seleccion_1ee.csv",
+      "bytes": 2003,
+      "sha256": "33277d838128e51d43c6bb3b8569ac54aaebb921b6c1a4ee49a7e1e9dcdc6bc8"
+    },
+    {
+      "path": "protocolo_figuras\\seleccion_1ee.png",
+      "bytes": 120696,
+      "sha256": "52d38702de745922543cf8c0e98151617d27ddd5185c77edaacf0d1b56c906a6"
+    },
+    {
+      "path": "protocolo_figuras\\seleccion_1ee.png.meta.json",
+      "bytes": 255,
+      "sha256": "10fe9285fab5977e5f7ba2a6db872338d51c1b6b4a56baf5048004cd91d2f52e"
+    },
+    {
+      "path": "protocolo_predicciones\\oof_preguntas_3_6.csv",
+      "bytes": 3067102,
+      "sha256": "75f243a6a5a65228ca80fb3cfea319df8f59024012aecb90a12dcc1b27187552"
+    },
+    {
+      "path": "protocolo_predicciones\\oof_protocolo_adult_all.csv",
+      "bytes": 825066,
+      "sha256": "06801558013206d81e0e03403302f62cd54197124f93a31c074f8b1bcfb31579"
+    },
+    {
+      "path": "protocolo_modelos\\main_recipe_logistic_median_valores_fijos.joblib",
+      "bytes": 2155,
+      "sha256": "7bedd351257ec8ddd87613d6c5630dc73854906461dbf8f2c4c3f82d88d07ed9"
+    },
+    {
+      "path": "protocolo_modelos\\modelo_final_logistic_elasticnet.joblib",
+      "bytes": 2054,
+      "sha256": "e6af88fd164e08153d77a676026012816bf917f6195171abad7831a4a16d44a4"
+    }
+  ]
+}

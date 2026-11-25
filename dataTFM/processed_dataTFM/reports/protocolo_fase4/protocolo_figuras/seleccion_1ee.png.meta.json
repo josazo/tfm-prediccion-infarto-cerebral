@@ -1,0 +1,3 @@
+{
+  "caption": "Log loss interna media (± 1 EE) de la mejor combinación de cada receta elegible en cada pliegue externo. Línea discontinua: límite de 1 EE de la mejor receta. Borde negro: receta elegida (menor complexity_rank dentro del límite)."
+}

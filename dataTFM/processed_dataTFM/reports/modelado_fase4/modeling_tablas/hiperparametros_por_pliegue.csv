@@ -1,0 +1,21 @@
+﻿model,outer_fold,best_params,inner_neg_log_loss,inner_average_precision,n_iter,grid_edge
+logit_spline_l2,0,"{""C"": 0.031623}",-0.18739902244956208,0.19263648106026215,20.0,
+logit_spline_l2,1,"{""C"": 0.1}",-0.18748591911334458,0.1974760287458689,29.0,
+logit_spline_l2,2,"{""C"": 0.1}",-0.1870942391861678,0.20936999289328453,29.0,
+logit_spline_l2,3,"{""C"": 0.031623}",-0.1870280502932436,0.19350717589325978,20.0,
+logit_spline_l2,4,"{""C"": 0.1}",-0.1821902182753104,0.23326310090248792,28.0,
+elastic_net,0,"{""C"": 0.1, ""l1_ratio"": 1.0}",-0.186626528047605,0.18853811801290718,34.0,l1_ratio
+elastic_net,1,"{""C"": 0.1, ""l1_ratio"": 0.75}",-0.1856874472994404,0.20800889189851274,105.0,
+elastic_net,2,"{""C"": 0.1, ""l1_ratio"": 0.25}",-0.18601750232316314,0.22572443606240827,116.0,
+elastic_net,3,"{""C"": 0.1, ""l1_ratio"": 1.0}",-0.18615783263068925,0.18869565363285018,25.0,l1_ratio
+elastic_net,4,"{""C"": 0.464159, ""l1_ratio"": 0.1}",-0.18179436902179907,0.2336477882465117,306.0,l1_ratio
+random_forest,0,"{""max_features"": 0.5, ""min_samples_leaf"": 80}",-0.18853456760647852,0.18899476614889008,,
+random_forest,1,"{""max_features"": 0.5, ""min_samples_leaf"": 80}",-0.18729863984288364,0.20168824130894786,,
+random_forest,2,"{""max_features"": 0.5, ""min_samples_leaf"": 40}",-0.18580149235149823,0.21488845461080844,,
+random_forest,3,"{""max_features"": 0.5, ""min_samples_leaf"": 40}",-0.18622907401368866,0.18182390462174863,,
+random_forest,4,"{""max_features"": 0.5, ""min_samples_leaf"": 80}",-0.18430838718188558,0.20718404329283416,,
+hist_gb,0,"{""learning_rate"": 0.01, ""max_leaf_nodes"": 8, ""min_samples_leaf"": 200}",-0.18895058986154675,0.18558644130896634,280.0,"learning_rate, max_leaf_nodes, min_samples_leaf"
+hist_gb,1,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 200}",-0.18560008908661957,0.19720913565591006,108.0,min_samples_leaf
+hist_gb,2,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 8, ""min_samples_leaf"": 200}",-0.18611823839412991,0.21128328064071114,228.0,"max_leaf_nodes, min_samples_leaf"
+hist_gb,3,"{""learning_rate"": 0.01, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 50}",-0.18462442671785584,0.2025928004369045,398.0,"learning_rate, min_samples_leaf"
+hist_gb,4,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 200}",-0.1821265310813223,0.23695583360995873,52.0,"learning_rate, min_samples_leaf"

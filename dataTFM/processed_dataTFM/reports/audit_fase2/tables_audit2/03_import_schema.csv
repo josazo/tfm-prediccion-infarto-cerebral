@@ -1,0 +1,13 @@
+variable,dtype,role
+id,string,identifier
+gender,string,candidate_predictor
+age,Float64,candidate_predictor
+hypertension,Int64,candidate_predictor
+heart_disease,Int64,candidate_predictor
+ever_married,string,candidate_predictor
+work_type,string,candidate_predictor
+Residence_type,string,candidate_predictor
+avg_glucose_level,Float64,candidate_predictor
+bmi,Float64,candidate_predictor
+smoking_status,string,candidate_predictor
+stroke,Int64,outcome

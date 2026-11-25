@@ -1,0 +1,13 @@
+variable,dtype
+id,string
+gender,category
+age,Float64
+hypertension,Int64
+heart_disease,Int64
+ever_married,category
+work_type,category
+Residence_type,category
+avg_glucose_level,Float64
+bmi,Float64
+smoking_status,category
+stroke,Int64

@@ -1,0 +1,228 @@
+{
+  "fixed_utc": "2026-11-18T13:56:25.974855+00:00",
+  "decision_date": "2026-11-18",
+  "configs": [
+    {
+      "config": "adult_all",
+      "cohort": "adult",
+      "feature_set": "all",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "source": "fase4"
+    },
+    {
+      "config": "full_all",
+      "cohort": "full",
+      "feature_set": "all",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "source": "nuevo"
+    },
+    {
+      "config": "age40_all",
+      "cohort": "age40",
+      "feature_set": "all",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "source": "nuevo"
+    },
+    {
+      "config": "adult_no_social",
+      "cohort": "adult",
+      "feature_set": "no_social",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "source": "nuevo"
+    },
+    {
+      "config": "adult_age_only",
+      "cohort": "adult",
+      "feature_set": "age_only",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2"
+      ],
+      "source": "nuevo"
+    },
+    {
+      "config": "adult_age_social",
+      "cohort": "adult",
+      "feature_set": "age_social",
+      "models": [
+        "null_prevalence",
+        "logit_spline_l2"
+      ],
+      "source": "nuevo"
+    },
+    {
+      "config": "adult_all_bmi_ind",
+      "cohort": "adult",
+      "feature_set": "all",
+      "models": [
+        "logit_spline_l2_bmi_ind"
+      ],
+      "source": "nuevo"
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison": "full_vs_adult",
+      "question": "Q3",
+      "evaluated_on": "adultos",
+      "models": [
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "reference": [
+        "adult_all",
+        null
+      ],
+      "alternative": [
+        "full_all",
+        null
+      ]
+    },
+    {
+      "comparison": "age40_vs_adult",
+      "question": "Q4",
+      "evaluated_on": "≥ 40 años",
+      "models": [
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "reference": [
+        "adult_all",
+        null
+      ],
+      "alternative": [
+        "age40_all",
+        null
+      ]
+    },
+    {
+      "comparison": "no_social_vs_all",
+      "question": "Q6",
+      "evaluated_on": "adultos",
+      "models": [
+        "logit_spline_l2",
+        "elastic_net",
+        "random_forest",
+        "hist_gb"
+      ],
+      "reference": [
+        "adult_all",
+        null
+      ],
+      "alternative": [
+        "adult_no_social",
+        null
+      ]
+    },
+    {
+      "comparison": "age_social_vs_age_only",
+      "question": "Q5",
+      "evaluated_on": "adultos",
+      "models": [
+        "logit_spline_l2"
+      ],
+      "reference": [
+        "adult_age_only",
+        null
+      ],
+      "alternative": [
+        "adult_age_social",
+        null
+      ]
+    },
+    {
+      "comparison": "bmi_indicator_vs_principal",
+      "question": "IMC ausente",
+      "evaluated_on": "adultos",
+      "models": [
+        "logit_spline_l2"
+      ],
+      "reference": [
+        "adult_all",
+        "logit_spline_l2"
+      ],
+      "alternative": [
+        "adult_all_bmi_ind",
+        "logit_spline_l2_bmi_ind"
+      ]
+    }
+  ],
+  "subgroups": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "age_band": [
+      "18-39",
+      "40-49",
+      "50-59",
+      "60-69",
+      "≥70"
+    ],
+    "hypertension": [
+      "0",
+      "1"
+    ],
+    "heart_disease": [
+      "0",
+      "1"
+    ],
+    "bmi_missing": [
+      "No",
+      "Sí"
+    ]
+  },
+  "min_events_discrimination": 10,
+  "bootstrap": {
+    "compare": 2000,
+    "subgroup": 1000,
+    "stability": {
+      "logit_spline_l2": 200,
+      "elastic_net": 200,
+      "random_forest": 50,
+      "hist_gb": 50
+    },
+    "retune": {
+      "logit_spline_l2": true,
+      "elastic_net": true,
+      "random_forest": false,
+      "hist_gb": false
+    },
+    "elastic_net_l1_ratio": "fijo en el valor del modelo final"
+  },
+  "thresholds": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "tuning_metric": "neg_log_loss",
+  "seed": 42
+}

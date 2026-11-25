@@ -1,0 +1,48 @@
+{
+  "dtypes": {
+    "id": "string",
+    "gender": "category",
+    "age": "Float64",
+    "hypertension": "Int64",
+    "heart_disease": "Int64",
+    "ever_married": "category",
+    "work_type": "category",
+    "Residence_type": "category",
+    "avg_glucose_level": "Float64",
+    "bmi": "Float64",
+    "smoking_status": "category",
+    "stroke": "Int64"
+  },
+  "categories": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "ever_married": [
+      "No",
+      "Yes"
+    ],
+    "work_type": [
+      "Private",
+      "Self-employed",
+      "Govt_job",
+      "children",
+      "Never_worked"
+    ],
+    "Residence_type": [
+      "Rural",
+      "Urban"
+    ],
+    "smoking_status": [
+      "formerly smoked",
+      "never smoked",
+      "smokes",
+      "Unknown"
+    ]
+  },
+  "missing_policy": "Valores ausentes sin imputar; Unknown es una categoría.",
+  "identifier_not_predictor": "id",
+  "adult_rule": "age >= 18",
+  "source_sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420"
+}

@@ -1,0 +1,94 @@
+{
+  "recipe": "logistic_elasticnet",
+  "hyperparameters": {
+    "C": 0.1,
+    "l1_ratio": 0.75,
+    "solver": "saga"
+  },
+  "fitted_on": {
+    "cohort": "adult",
+    "n": 4253,
+    "events": 247
+  },
+  "imputation_medians": {
+    "age": 51.0,
+    "avg_glucose_level": 92.44,
+    "bmi": 29.2
+  },
+  "scaling": {
+    "age": {
+      "mean": 50.20785328003762,
+      "sd": 17.825170884746335
+    },
+    "avg_glucose_level": {
+      "mean": 108.50620738302375,
+      "sd": 47.76641575959
+    },
+    "bmi": {
+      "mean": 30.382177286621207,
+      "sd": 7.082826782521764
+    }
+  },
+  "categories": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "hypertension": [
+      "0",
+      "1"
+    ],
+    "heart_disease": [
+      "0",
+      "1"
+    ],
+    "ever_married": [
+      "No",
+      "Yes"
+    ],
+    "work_type": [
+      "Govt_job",
+      "Never_worked",
+      "Private",
+      "Self-employed"
+    ],
+    "Residence_type": [
+      "Rural",
+      "Urban"
+    ],
+    "smoking_status": [
+      "Unknown",
+      "formerly smoked",
+      "never smoked",
+      "smokes"
+    ]
+  },
+  "reference_levels": {
+    "gender": "Female",
+    "hypertension": "0",
+    "heart_disease": "0",
+    "ever_married": "No",
+    "work_type": "Private",
+    "Residence_type": "Rural",
+    "smoking_status": "never smoked"
+  },
+  "intercept_original_scale": -7.346589208344051,
+  "coefficients_original_scale": {
+    "age": 0.06820121997154877,
+    "avg_glucose_level": 0.004151280505571013,
+    "bmi": 0.0,
+    "gender=Male": 0.0,
+    "hypertension=1": 0.20963300135443086,
+    "heart_disease=1": 0.08158559698682397,
+    "ever_married=Yes": 0.0,
+    "work_type=Govt_job": -0.09497372859582502,
+    "work_type=Never_worked": -0.09497372859582502,
+    "work_type=Self-employed": -0.12988939926142118,
+    "Residence_type=Urban": 0.0,
+    "smoking_status=Unknown": 0.05136815534237978,
+    "smoking_status=formerly smoked": 0.05136815534237978,
+    "smoking_status=smokes": 0.05136815534237978
+  },
+  "unseen_category_rule": "contribución 0 respecto al intercepto estandarizado (handle_unknown='ignore')",
+  "model_sha256": "e6af88fd164e08153d77a676026012816bf917f6195171abad7831a4a16d44a4"
+}

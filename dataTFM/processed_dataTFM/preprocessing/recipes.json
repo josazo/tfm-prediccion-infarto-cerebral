@@ -1,0 +1,367 @@
+{
+  "module_version": "1.3.0",
+  "feature_sets": {
+    "all": [
+      "age",
+      "avg_glucose_level",
+      "bmi",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "smoking_status"
+    ],
+    "age_only": [
+      "age"
+    ],
+    "age_social": [
+      "age",
+      "ever_married",
+      "work_type"
+    ],
+    "no_social": [
+      "age",
+      "avg_glucose_level",
+      "bmi",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "Residence_type",
+      "smoking_status"
+    ],
+    "no_bmi": [
+      "age",
+      "avg_glucose_level",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "smoking_status"
+    ],
+    "no_glucose": [
+      "age",
+      "bmi",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "smoking_status"
+    ],
+    "no_smoking": [
+      "age",
+      "avg_glucose_level",
+      "bmi",
+      "gender",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type"
+    ]
+  },
+  "recipes": [
+    {
+      "name": "null",
+      "model": "null",
+      "imputation": "median",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 0,
+      "role": "reference",
+      "eligible_for_selection": false
+    },
+    {
+      "name": "logistic_median",
+      "model": "logistic",
+      "imputation": "median",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 1,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "logistic_elasticnet",
+      "model": "elasticnet",
+      "imputation": "median",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 1,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "logistic_multiple",
+      "model": "logistic",
+      "imputation": "multiple",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 2,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "logistic_splines",
+      "model": "logistic",
+      "imputation": "median",
+      "splines": true,
+      "smote": false,
+      "complexity_rank": 3,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "random_forest",
+      "model": "rf",
+      "imputation": "median",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 4,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "boosting",
+      "model": "boosting",
+      "imputation": "median",
+      "splines": false,
+      "smote": false,
+      "complexity_rank": 4,
+      "role": "candidate",
+      "eligible_for_selection": true
+    },
+    {
+      "name": "logistic_smotenc",
+      "model": "logistic",
+      "imputation": "median",
+      "splines": false,
+      "smote": true,
+      "complexity_rank": 5,
+      "role": "sensitivity",
+      "eligible_for_selection": false
+    }
+  ],
+  "excluded_models": {
+    "svm_rbf": "Sin probabilidades nativas: SVC(probability=True) añade un escalado de Platt con validación cruzada interna propia, y la métrica principal es la log-loss; menos interpretable; la planificación ya lo marcaba como opcional."
+  },
+  "n_imputations": 5,
+  "random_state": 42,
+  "main_recipe": "logistic_median",
+  "selection_rule": {
+    "fixed_on": "2026-11-10",
+    "fixed_before_outer_evaluation": true,
+    "primary_metric": "log_loss",
+    "primary_metric_sklearn_scoring": "neg_log_loss",
+    "primary_metric_scope": "media de los 5 pliegues internos de cada pliegue externo",
+    "tie_rule": "one_standard_error",
+    "tie_rule_detail": "Entre las recetas elegibles cuya log-loss interna media no supere la mejor en más de 1 error estándar (DE entre pliegues internos / sqrt(5)), se elige la de menor complexity_rank; si empatan en rango, la de menor log-loss.",
+    "hyperparameter_rule": "misma métrica primaria (neg_log_loss) dentro de los pliegues internos",
+    "hyperparameter_grids": {
+      "null": {},
+      "logistic_median": {
+        "model__C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "logistic_elasticnet": {
+        "model__C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ],
+        "model__l1_ratio": [
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      },
+      "logistic_multiple": {},
+      "logistic_splines": {
+        "model__C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      },
+      "random_forest": {
+        "model__min_samples_leaf": [
+          5,
+          20,
+          50
+        ],
+        "model__max_features": [
+          "sqrt",
+          0.5
+        ]
+      },
+      "boosting": {
+        "model__learning_rate": [
+          0.03,
+          0.1
+        ],
+        "model__max_iter": [
+          100,
+          300
+        ],
+        "model__max_leaf_nodes": [
+          7,
+          15
+        ]
+      },
+      "logistic_smotenc": {
+        "model__C": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ]
+      }
+    },
+    "reference_model": "null (prevalencia del entrenamiento): se evalúa siempre y se informa junto a cada receta; no es elegible",
+    "reported_metrics_outer_test": [
+      "log_loss",
+      "brier",
+      "roc_auc",
+      "average_precision",
+      "calibration_intercept",
+      "calibration_slope"
+    ],
+    "calibration_definition": "Regresión logística de y sobre logit(p) en el test externo: pendiente = coeficiente; intercepto = intercepto con logit(p) como offset (calibración en promedio).",
+    "not_selection_criteria": [
+      "average_precision",
+      "umbral de decisión",
+      "sensibilidad a un umbral"
+    ],
+    "smotenc_role": "análisis de sensibilidad; excluido de la selección porque altera la calibración",
+    "comparisons_questions_3_to_6": "Se usa main_recipe con los mismos pliegues; no se re-selecciona receta por población ni por conjunto de variables.",
+    "outer_test_use": "solo estimación final; nunca para elegir receta, hiperparámetros, umbral ni calibración"
+  },
+  "threshold_policy": {
+    "fixed_on": "2026-11-10",
+    "illustrative_thresholds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "status": "ilustrativos; el proyecto no define uso clínico ni balance de daños y beneficios",
+    "reported_at_each_threshold": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "positive_fraction"
+    ],
+    "not_allowed": [
+      "elegir un umbral con el test externo",
+      "optimizar Youden u otro criterio",
+      "presentar un umbral como recomendación"
+    ],
+    "decision_curve": "no se incluye: requiere un uso definido para fijar el rango de umbrales de daño/beneficio",
+    "note": "VPP y VPN dependen de la prevalencia de cada cohorte (4,9 %, 5,8 %, 8,2 %)"
+  },
+  "paired_comparisons": {
+    "fixed_on": "2026-11-10",
+    "functions": "tfm_preprocessing.outer_fold_predictions + paired_fold_comparison (>= 1.2.0)",
+    "recipe": "main_recipe (logistic_median) con hiperparámetros fijos; sin re-selección",
+    "difference": "B - A en cada pliegue externo, sobre las mismas personas",
+    "interval": "t con corrección de Nadeau-Bengio para K-fold: var = (1/K + 1/(K-1)) s^2, gl = K - 1 = 4",
+    "primary_metric": "log_loss",
+    "secondary_metrics": [
+      "brier",
+      "roc_auc",
+      "calibration_slope"
+    ],
+    "comparisons": [
+      {
+        "question": 3,
+        "A": {
+          "cohort": "full",
+          "feature_set": "all"
+        },
+        "B": {
+          "cohort": "adult",
+          "feature_set": "all"
+        },
+        "evaluated_on": "adultos comunes"
+      },
+      {
+        "question": 4,
+        "A": {
+          "cohort": "adult",
+          "feature_set": "all"
+        },
+        "B": {
+          "cohort": "age40",
+          "feature_set": "all"
+        },
+        "evaluated_on": "personas >= 40 comunes"
+      },
+      {
+        "question": 5,
+        "A": {
+          "cohort": "adult",
+          "feature_set": "age_only"
+        },
+        "B": {
+          "cohort": "adult",
+          "feature_set": "age_social"
+        },
+        "evaluated_on": "adultos"
+      },
+      {
+        "question": 5,
+        "A": {
+          "cohort": "adult",
+          "feature_set": "no_social"
+        },
+        "B": {
+          "cohort": "adult",
+          "feature_set": "all"
+        },
+        "evaluated_on": "adultos"
+      },
+      {
+        "question": 6,
+        "A": {
+          "cohort": "adult",
+          "feature_set": "all"
+        },
+        "B": {
+          "cohort": "adult",
+          "feature_set": "no_social"
+        },
+        "evaluated_on": "adultos"
+      },
+      {
+        "question": 6,
+        "A": {
+          "cohort": "age40",
+          "feature_set": "all"
+        },
+        "B": {
+          "cohort": "age40",
+          "feature_set": "no_social"
+        },
+        "evaluated_on": "personas >= 40"
+      }
+    ],
+    "reference": "cada comparación se acompaña de la log-loss del modelo nulo en las mismas personas",
+    "not_allowed": "comparar métricas de cohortes distintas evaluadas sobre personas distintas; AP y VPP dependen de la prevalencia (4,9 %, 5,8 %, 8,2 %)"
+  },
+  "population_exclusions": [
+    "gender_other_n1"
+  ],
+  "no_global_fitted_preprocessing": true
+}

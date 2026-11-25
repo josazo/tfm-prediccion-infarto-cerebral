@@ -1,0 +1,11 @@
+﻿variable,median_position,best_position,worst_position,times_top3
+age,1.0,1.0,1.0,8
+avg_glucose_level,2.0,2.0,3.0,8
+bmi,4.0,2.0,10.0,4
+hypertension,4.0,3.0,6.0,2
+work_type,4.5,3.0,8.0,2
+smoking_status,6.0,5.0,7.0,0
+ever_married,7.0,5.0,10.0,0
+heart_disease,7.0,4.0,10.0,0
+Residence_type,8.5,7.0,10.0,0
+gender,9.0,6.0,10.0,0

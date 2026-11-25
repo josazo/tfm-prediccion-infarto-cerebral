@@ -1,0 +1,4 @@
+﻿variable,method,statistic,df,p_value,p_adjusted_holm
+age10,"Firth Wald subespacio lineal, aproximado",4.221435944569808,2,0.12115095217425548,0.36345285652276643
+glucose10,"Firth Wald subespacio lineal, aproximado",0.08234128881894331,2,0.9596653544468096,1.0
+bmi5,"Firth Wald subespacio lineal, aproximado",0.2793300331510234,2,0.8696495047800905,1.0

@@ -1,0 +1,13 @@
+﻿variable,model,spearman_value_shap
+age,logit_spline_l2,0.9953481553891551
+age,elastic_net,0.9942578060116267
+age,random_forest,0.9519042063960347
+age,hist_gb,0.959193768674093
+avg_glucose_level,logit_spline_l2,0.5270482306520063
+avg_glucose_level,elastic_net,0.9841012642088913
+avg_glucose_level,random_forest,0.6099751286079783
+avg_glucose_level,hist_gb,0.4873304463098003
+bmi,logit_spline_l2,-0.1454746608758791
+bmi,elastic_net,-0.05711303139832889
+bmi,random_forest,-0.04678664196233555
+bmi,hist_gb,-0.021366246601438602

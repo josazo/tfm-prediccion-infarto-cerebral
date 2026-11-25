@@ -1,0 +1,46 @@
+{
+  "status": "auditoria_completada",
+  "executed_utc": "2026-11-07T18:40:40.129732+00:00",
+  "source_notebook": "stroke_contraste_hipotesis.ipynb",
+  "source_notebook_sha256": "cd5bac0f7d873a25c355159077bf8b34811980f57ad3992c754ccd2942f1e8dc",
+  "input_csv": "D:\\Usuario\\Desktop\\Estudios\\Master-CEMP-Bioinformatica-y-Bioestadistica\\TFM-MBIOINF-CEMP\\proyectoTFM-MBIOINF-CEMP\\dataTFM\\stroke.csv",
+  "sha256": "644d473b05d2797006bd94865e4f8bb057f0c721617911613c82c8fcfc707420",
+  "adult_rule": "age >= 18",
+  "rows": {
+    "total": 5110,
+    "excluded_minors": 856,
+    "adult": 4254
+  },
+  "issues_count": 107,
+  "blocking_errors": 0,
+  "raw_file_unchanged": true,
+  "csv_reference_counts_verified": true,
+  "reused_function": "find_data_path (sin modificaciones)",
+  "hypothesis_test_outputs_modified": false,
+  "versions": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "plotly": "7.1.0",
+    "kaleido": "1.5.0",
+    "IPython": "9.17.1"
+  },
+  "figure_exports": [
+    {
+      "figure": "01_flujo.png",
+      "png_created": true,
+      "status": "ok"
+    },
+    {
+      "figure": "02_balance_adultos.png",
+      "png_created": true,
+      "status": "ok"
+    },
+    {
+      "figure": "03_ausencias.png",
+      "png_created": true,
+      "status": "ok"
+    }
+  ]
+}

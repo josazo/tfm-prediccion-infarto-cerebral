@@ -1,0 +1,3 @@
+{
+  "caption": "Gráficos de dependencia SHAP de las variables continuas por modelo, pacientes de test. ρ = Spearman entre valor y SHAP."
+}

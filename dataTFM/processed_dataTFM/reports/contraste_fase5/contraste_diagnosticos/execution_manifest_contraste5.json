@@ -1,0 +1,475 @@
+{
+  "timestamp_utc": "2026-11-18T15:22:16.141200+00:00",
+  "status": "completed",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "data_sources": [
+    {
+      "role": "adult_X",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\X_adult_unimputed.csv",
+      "bytes": 246427,
+      "sha256": "bdb54ebd881e9560e3344e90609760b632329c26be50e11bd01d0a07abb38b6c",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_y",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\y_adult.csv",
+      "bytes": 12767,
+      "sha256": "2e04d40c742f5c41d701f5d1add5be1cf7c94700f7ab9436bb74fb8ebc863484",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_trace",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\datasets\\adult\\adult_traceability.csv",
+      "bytes": 49290,
+      "sha256": "27f79d9b6a8932394828bc3e456e553919b9abe415e83b9ba1120fe46e448301",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_splits",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_nested_splits.json",
+      "bytes": 605750,
+      "sha256": "93c812f3cea8b45a203964e448b5aae9df38c7144eef213d26d5ad470c46e2c6",
+      "matches_reference": true
+    },
+    {
+      "role": "adult_membership",
+      "path": "dataTFM\\processed_dataTFM\\preprocessing\\splits\\adult_fold_membership.csv",
+      "bytes": 57807,
+      "sha256": "cb88d8b3e762cdfbd4662f93eacb122a7d8e51533a295a2b0e1c72e68b7327bd",
+      "matches_reference": true
+    }
+  ],
+  "inputs": [
+    {
+      "role": "module",
+      "path": "dataTFM\\processed_dataTFM\\modelling\\code\\tfm_modelling.py",
+      "bytes": 18479,
+      "sha256": "4c8dc1772595ae58e3fb3af493b4c3c286ca74130aa8c6b3c7c4eaaa12862091"
+    },
+    {
+      "role": "oof_main",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\predicciones\\oof_adult_all_neg_log_loss.csv",
+      "bytes": 500404,
+      "sha256": "0fcff8983dbbc25ee3d47bdb487b019306243275e25b29970191c683da20d3d4"
+    },
+    {
+      "role": "oof_bmi_ind",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_predicciones\\oof_adult_all_bmi_ind.csv",
+      "bytes": 133584,
+      "sha256": "c9151248115e0a9def5fadccbd9808ea0cc065c592926f72ce6454f887d96f2c"
+    },
+    {
+      "role": "paso1_ajuste",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso1_ajuste_por_pliegue.csv",
+      "bytes": 9643,
+      "sha256": "96d058614d5ebb96fa2a7cf077b6bf5c1217f5000aa814eaa0b52291477f435e"
+    },
+    {
+      "role": "paso1_comparaciones",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso1_comparaciones_apareadas.csv",
+      "bytes": 16165,
+      "sha256": "f8b6afedb50df510d1be09fd233ff5c7cda888be0fbd2c16e22440882f123a5e"
+    },
+    {
+      "role": "paso2_subgrupos",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso2_subgrupos.csv",
+      "bytes": 18647,
+      "sha256": "4adbae7578124138022431a45aefb41c2581eed6691aee9ee612cda156580043"
+    },
+    {
+      "role": "paso2_optimismo",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso2_optimismo.csv",
+      "bytes": 2324,
+      "sha256": "7b48cb64dc78f1f0242513646742ff93ff7e8000de4f4f404bf0f2519ccf1f3c"
+    },
+    {
+      "role": "paso2_seleccion_en",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso2_seleccion_elastic_net.csv",
+      "bytes": 1380,
+      "sha256": "af41a3a89c4f10ad8cba2351ed44c67992fb639a6edc6120621691763a4d4703"
+    },
+    {
+      "role": "paso3_concordancia",
+      "path": "dataTFM\\processed_dataTFM\\reports\\robustez_fase5\\robustez_tablas\\paso3_concordancia_fn.csv",
+      "bytes": 192,
+      "sha256": "6a1edbd249f9c52337944ff4e0a0a107625885852633043d994f7b11f10c2d77"
+    },
+    {
+      "role": "logit_spline_l2_fold0",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold0.joblib",
+      "bytes": 3075,
+      "sha256": "b19362d993d46d6de406dea0619d755984179ddfe50ee24560f94e852a8816a3"
+    },
+    {
+      "role": "logit_spline_l2_fold1",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold1.joblib",
+      "bytes": 3066,
+      "sha256": "5bf26def77d1be171e47e70758b2456ee83bd63a9f1be4dd1b419e075d49173d"
+    },
+    {
+      "role": "logit_spline_l2_fold2",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold2.joblib",
+      "bytes": 3079,
+      "sha256": "a7700d0b40a7ea3bb4f8c539e2a8046f85c7c568c056b508e907f2acf1e19a60"
+    },
+    {
+      "role": "logit_spline_l2_fold3",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold3.joblib",
+      "bytes": 3085,
+      "sha256": "2293b3ace73d912924ebe1b1b118c1d79d5cfd0be1379c844851c7d125469029"
+    },
+    {
+      "role": "logit_spline_l2_fold4",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\logit_spline_l2_fold4.joblib",
+      "bytes": 3083,
+      "sha256": "344a1203cd45aebc8340d41fec8296f03bd5e52782c1c8f6dd065f449b337bf3"
+    },
+    {
+      "role": "elastic_net_fold0",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\elastic_net_fold0.joblib",
+      "bytes": 1997,
+      "sha256": "6d384f9233c43dc20f783273c795002f97011d5839aad902c9e7e2d7d0f1b451"
+    },
+    {
+      "role": "elastic_net_fold1",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\elastic_net_fold1.joblib",
+      "bytes": 2025,
+      "sha256": "74d03e4be2463e1250b09654398253ae943cd20eb48e806c494b5c9c95f0adcd"
+    },
+    {
+      "role": "elastic_net_fold2",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\elastic_net_fold2.joblib",
+      "bytes": 2129,
+      "sha256": "e7a98973542b96830c54629e47879d6fe1fd19e8e1e62b79f668632d4932cf87"
+    },
+    {
+      "role": "elastic_net_fold3",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\elastic_net_fold3.joblib",
+      "bytes": 1985,
+      "sha256": "a9fb8c00250e1a3db6a6bcf87992e431ac96ded39c833b30e4acac688a00b6ea"
+    },
+    {
+      "role": "elastic_net_fold4",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\elastic_net_fold4.joblib",
+      "bytes": 2153,
+      "sha256": "1da0e068c8ab6e1fd1be1c7961b29411bcab532f21dd7d803d68e37152ebd816"
+    },
+    {
+      "role": "random_forest_fold0",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\random_forest_fold0.joblib",
+      "bytes": 293244,
+      "sha256": "91eeec5609b565d838f82003933babd35419e445bde4cd23f5d87a7c0ff95943"
+    },
+    {
+      "role": "random_forest_fold1",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\random_forest_fold1.joblib",
+      "bytes": 297897,
+      "sha256": "d7568d1b748ca7c9e394f22fde29a32a88ebbba96ef5abe9acafa5c26f8aa2b2"
+    },
+    {
+      "role": "random_forest_fold2",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\random_forest_fold2.joblib",
+      "bytes": 478544,
+      "sha256": "703b75acfc39757e5f4624cf681916f4983ecf332090627c849dbd3bf3e69ed5"
+    },
+    {
+      "role": "random_forest_fold3",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\random_forest_fold3.joblib",
+      "bytes": 486579,
+      "sha256": "1359da1330529018c47c1e1cd1cd4226476f8259f889eb852dc93d96b928a2fb"
+    },
+    {
+      "role": "random_forest_fold4",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\random_forest_fold4.joblib",
+      "bytes": 292329,
+      "sha256": "9ea6cca7bccd8aef890bef8da33deabbebc0aa3e6345e725439148d5364d947e"
+    },
+    {
+      "role": "hist_gb_fold0",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\hist_gb_fold0.joblib",
+      "bytes": 73545,
+      "sha256": "eb4278c0fd75dfee38899f9ab8425089fc90dd88c26dc96f047162387065a9bd"
+    },
+    {
+      "role": "hist_gb_fold1",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\hist_gb_fold1.joblib",
+      "bytes": 18614,
+      "sha256": "2acb45511b24d1307c0b5dcba6647a75d89bfe5a2c8ba5837a3a15883d176ad1"
+    },
+    {
+      "role": "hist_gb_fold2",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\hist_gb_fold2.joblib",
+      "bytes": 65609,
+      "sha256": "ece23d8bcaa903c262cdb80e8ab2470538ddf88215a0eaa582feea5d79a3d521"
+    },
+    {
+      "role": "hist_gb_fold3",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\hist_gb_fold3.joblib",
+      "bytes": 53377,
+      "sha256": "cdba66833e76113b0e5dc9741415af36d6f15a79aa9963a16c161b8f427bac93"
+    },
+    {
+      "role": "hist_gb_fold4",
+      "path": "dataTFM\\processed_dataTFM\\reports\\modelado_fase4\\modelos\\adult_all_neg_log_loss\\hist_gb_fold4.joblib",
+      "bytes": 12491,
+      "sha256": "e4d1786f601d01c403838d97325a84c7a2fb274ba306bdf398fb640761dba0b7"
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "shap": "0.54.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "protocol": {
+    "fixed_utc": "2026-11-18T15:19:40.636382+00:00",
+    "decision_date": "2026-11-18",
+    "permutation": {
+      "units": [
+        "age",
+        "avg_glucose_level",
+        "bmi",
+        "gender",
+        "hypertension",
+        "heart_disease",
+        "ever_married",
+        "work_type",
+        "Residence_type",
+        "smoking_status",
+        "bloque_social",
+        "bloque_clinico"
+      ],
+      "groups": {
+        "bloque_social": [
+          "ever_married",
+          "work_type"
+        ],
+        "bloque_clinico": [
+          "hypertension",
+          "heart_disease"
+        ]
+      },
+      "n_permutations": 30,
+      "metrics": [
+        "log_loss (principal)",
+        "auroc",
+        "average_precision"
+      ]
+    },
+    "shap": {
+      "linear": "LinearExplainer, Independent masker, fondo 200 del entrenamiento del pliegue",
+      "trees": "TreeExplainer tree_path_dependent",
+      "aggregation": "suma por variable original",
+      "scales": {
+        "logit_spline_l2": "log-odds",
+        "elastic_net": "log-odds",
+        "hist_gb": "log-odds",
+        "random_forest": "probabilidad"
+      }
+    },
+    "interactions": {
+      "models": [
+        "random_forest",
+        "hist_gb"
+      ],
+      "patients_per_fold": 300
+    },
+    "error_threshold": 0.1,
+    "deviation": "SHAP intervencional sustituido por path-dependent en árboles por falta de aditividad en HGB.",
+    "external_evidence": "INTERSTROKE 2016; AHA/ASA 2024; revisiones de edad e IMC; literatura del conjunto Kaggle",
+    "seed": 42
+  },
+  "limitations": [
+    "Explicaciones descriptivas, no causales.",
+    "SHAP intervencional (logísticas) frente a path-dependent (árboles).",
+    "Random forest en escala de probabilidad.",
+    "Contraste externo cualitativo."
+  ],
+  "outputs": [
+    {
+      "path": "contraste_tablas\\paso4_interacciones.csv",
+      "bytes": 4903,
+      "sha256": "c5060e89d737e84c84622fa78e9e2429dc4b059ad4693694fe27379fc7a2f429"
+    },
+    {
+      "path": "contraste_tablas\\paso4_interacciones_resumen.csv",
+      "bytes": 111,
+      "sha256": "752fe5b903dbecdfc2d7ae2c6768b1bf6fda012f01d4abdaba89c2e861db308d"
+    },
+    {
+      "path": "contraste_tablas\\paso4_permutacion.csv",
+      "bytes": 8845,
+      "sha256": "647cc8a8d9175c3506d9ccfbea0ac3f017166f6b346fd9d822e809883fbb92e7"
+    },
+    {
+      "path": "contraste_tablas\\paso4_permutacion_por_pliegue.csv",
+      "bytes": 36508,
+      "sha256": "cb2fbbc544efdc39194b7be4993cd48a8bd85f77fdebe5d291b8703b15c798ab"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_bmi_indicador.csv",
+      "bytes": 698,
+      "sha256": "265c55bd1b37df84302aae909e7367b8f6b1d9b1b3dd1e1e217f7b9a91f7c782"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_comprobaciones.csv",
+      "bytes": 1412,
+      "sha256": "fc1132d9d347999cf610916b2abb87c672120c3be89526e48b74919fefcb5684"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_dependencia_resumen.csv",
+      "bytes": 540,
+      "sha256": "84bd908ac322427aef27e604e5688db6da17394e756442d4c5d0baec021d1fdd"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_errores.csv",
+      "bytes": 999,
+      "sha256": "34accd0ef5077e3aadf54432f89321014e4b6dfc0d5e8297f3fb722ddd6ff674"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_importancia.csv",
+      "bytes": 4476,
+      "sha256": "e127446834d7f3a401f3a07c9246d948d0777922bd9bcce8b1aac9f692108d7f"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_oof_elastic_net.csv",
+      "bytes": 816061,
+      "sha256": "792f846ff7aade2e47f88d431b2545318c7499dc0557d59e4f0f3c24dc5051ae"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_oof_hist_gb.csv",
+      "bytes": 945035,
+      "sha256": "859c2011e2c4a7e6f31ee3d69f3c5ebdf401a48219baf83c962f4ab748c434ae"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_oof_logit_spline_l2.csv",
+      "bytes": 1083284,
+      "sha256": "834d1a9ef765009a59bde6dc18f19acb852653b35355d9dd00fc9354f078c7d6"
+    },
+    {
+      "path": "contraste_tablas\\paso4_shap_oof_random_forest.csv",
+      "bytes": 1149844,
+      "sha256": "92d4e99f4f43946e95843141227f023f832d08b7ca07e9881d06385b724a2bd2"
+    },
+    {
+      "path": "contraste_tablas\\paso5_concordancia_predicciones.csv",
+      "bytes": 443,
+      "sha256": "fe3795a31fba99f64f9ea5ac0d1b9f3220c4418e956c1fbcf7a736f15b2d9ae8"
+    },
+    {
+      "path": "contraste_tablas\\paso5_consenso_importancia.csv",
+      "bytes": 337,
+      "sha256": "459fb46bb8dc24946bcbece74e30810686d8ddd042dbf244443c0da59f68e9a6"
+    },
+    {
+      "path": "contraste_tablas\\paso5_contraste_evidencia_externa.csv",
+      "bytes": 2075,
+      "sha256": "5affc9517b81950776e69a3c3bdc52b3d28f405a2f8cae6f658840cdb81f49d4"
+    },
+    {
+      "path": "contraste_tablas\\paso5_forma_efectos.csv",
+      "bytes": 1010,
+      "sha256": "03811a2127cae853c0d0e1fd358faa653cc583437cbd06c79b0263b9b102f94a"
+    },
+    {
+      "path": "contraste_tablas\\paso5_kendall_rankings.csv",
+      "bytes": 1398,
+      "sha256": "c2e19f782465155ea393753b9c238df8623f7c1142a17972be502616a906e064"
+    },
+    {
+      "path": "contraste_tablas\\paso5_literatura_conjunto_kaggle.csv",
+      "bytes": 1223,
+      "sha256": "41c44a8654effaee3292ff88fca229357de000f8d331da282f78547a94392ea2"
+    },
+    {
+      "path": "contraste_tablas\\paso5_sentido_categoricas.csv",
+      "bytes": 2049,
+      "sha256": "fc41d4de4d5e9d3189172fefd1453fc10576cd1cf6b937dd2ba2b98fc5edbe2b"
+    },
+    {
+      "path": "contraste_tablas\\paso5_sintesis_conclusiones.csv",
+      "bytes": 2071,
+      "sha256": "915335d4ef4559fc1959701eb1e0c1fb181d3891e7eded659843176e78e719fb"
+    },
+    {
+      "path": "contraste_figuras\\figure_data_paso4_interacciones.csv",
+      "bytes": 4903,
+      "sha256": "c5060e89d737e84c84622fa78e9e2429dc4b059ad4693694fe27379fc7a2f429"
+    },
+    {
+      "path": "contraste_figuras\\figure_data_paso4_permutacion.csv",
+      "bytes": 8845,
+      "sha256": "647cc8a8d9175c3506d9ccfbea0ac3f017166f6b346fd9d822e809883fbb92e7"
+    },
+    {
+      "path": "contraste_figuras\\figure_data_paso4_shap_dependencia.csv",
+      "bytes": 540,
+      "sha256": "84bd908ac322427aef27e604e5688db6da17394e756442d4c5d0baec021d1fdd"
+    },
+    {
+      "path": "contraste_figuras\\figure_data_paso4_shap_errores.csv",
+      "bytes": 999,
+      "sha256": "34accd0ef5077e3aadf54432f89321014e4b6dfc0d5e8297f3fb722ddd6ff674"
+    },
+    {
+      "path": "contraste_figuras\\figure_data_paso4_shap_importancia.csv",
+      "bytes": 4476,
+      "sha256": "e127446834d7f3a401f3a07c9246d948d0777922bd9bcce8b1aac9f692108d7f"
+    },
+    {
+      "path": "contraste_figuras\\paso4_interacciones.png",
+      "bytes": 124002,
+      "sha256": "306bac97f7e243d8876c5fa0d73e9677efc73dfed4a752bceca68397ad48a47b"
+    },
+    {
+      "path": "contraste_figuras\\paso4_interacciones.png.meta.json",
+      "bytes": 194,
+      "sha256": "4325d2ff073006d0dd74b87532986a09d307c3f5a93b28913bd3139d4cc4b47d"
+    },
+    {
+      "path": "contraste_figuras\\paso4_permutacion.png",
+      "bytes": 102153,
+      "sha256": "316f9efad0cb070cad7eb733c9aaa777d3f62b07d1be76bb3569877f36b4a529"
+    },
+    {
+      "path": "contraste_figuras\\paso4_permutacion.png.meta.json",
+      "bytes": 174,
+      "sha256": "4ba56242de7cf949b46e7fe0b98e3c1a787b359e6833769b30ac8f2d1a7276d8"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_dependencia.png",
+      "bytes": 549961,
+      "sha256": "7a953e552f3ea795e307d1eaac9565b52cc911af2cf4e011882baffa0c8b80e2"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_dependencia.png.meta.json",
+      "bytes": 142,
+      "sha256": "2ae4918f2f0053f1a95386a4324ee824a0406e7981446a45222650845fb9cf87"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_errores.png",
+      "bytes": 54654,
+      "sha256": "980a3d803ac9c775ca1fecb45ba1c4a2b5f228f317468c7f31f3299ce903b713"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_errores.png.meta.json",
+      "bytes": 185,
+      "sha256": "6031e0885d333217a6fc1c915be02f27fedd28656c57d5ea97522e02a66dd89a"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_importancia.png",
+      "bytes": 54845,
+      "sha256": "7bcac6c9eddf616c8fb920f0e9f3e5867c12970b45418bd43c06c4c43e30e15c"
+    },
+    {
+      "path": "contraste_figuras\\paso4_shap_importancia.png.meta.json",
+      "bytes": 154,
+      "sha256": "df9c62ccaa1f4e246b752577be111e0321207c9dd33bf6e86af8c30efe616f9d"
+    }
+  ]
+}

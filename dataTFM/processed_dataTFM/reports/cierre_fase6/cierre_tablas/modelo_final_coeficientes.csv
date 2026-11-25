@@ -1,0 +1,16 @@
+﻿term,level,reference,coef_standardized,coef_original,unit,odds_ratio_per_unit,excluded_by_l1
+age,,,1.2156984005410314,0.06820121997154877,por 10 años,1.9778535671871378,False
+avg_glucose_level,,,0.19829179056378599,0.004151280505571013,por 10 mg/dL,1.0423865095833407,False
+bmi,,,0.0,0.0,por 5 kg/m²,1.0,True
+gender,Male,Female,0.0,0.0,frente a Female,1.0,True
+hypertension,1,0,0.10029317372824667,0.20963300135443086,frente a 0,1.233225384850327,False
+heart_disease,1,0,0.036439978753687145,0.08158559698682397,frente a 0,1.0850060868609988,False
+ever_married,Yes,No,0.0,0.0,frente a No,1.0,True
+work_type,Govt_job,Private,0.0,-0.09497372859582502,frente a Private,0.9093968252859599,False
+work_type,Never_worked,Private,0.0,-0.09497372859582502,frente a Private,0.9093968252859599,False
+work_type,Self-employed,Private,-0.034915670665596164,-0.12988939926142118,frente a Private,0.8781925542946233,False
+Residence_type,Urban,Rural,0.0,0.0,frente a Rural,1.0,True
+smoking_status,Unknown,never smoked,0.0,0.05136815534237978,frente a never smoked,1.0527103829020847,False
+smoking_status,formerly smoked,never smoked,0.0,0.05136815534237978,frente a never smoked,1.0527103829020847,False
+smoking_status,smokes,never smoked,0.0,0.05136815534237978,frente a never smoked,1.0527103829020847,False
+intercepto,,todas las referencias,-3.3610327864444915,-7.346589208344051,,,False

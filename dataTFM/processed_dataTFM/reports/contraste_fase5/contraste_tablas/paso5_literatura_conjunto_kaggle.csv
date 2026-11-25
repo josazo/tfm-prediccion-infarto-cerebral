@@ -1,0 +1,9 @@
+﻿source,balancing,evaluation,auroc,notes
+"Akinwumi et al., Front Neurol 2025;16:1668420",corrección del desequilibrio (sin detalle de fuga),partición entrenamiento/test,0.836,LR y gradient boosting; sensibilidad baja
+"Univ. Wisconsin, proyecto STAT 451, 2024",no especificado en el resumen,validación cruzada,0.841,"LR: precisión 0,139, sensibilidad 0,799"
+"Almuzadid y Subhiyakto, JAIC 2025;9:828-837",SMOTE-ENN antes de dividir,hold-out 20 %,0.99,"exactitud, precisión y sensibilidad 98 %"
+"Kusuma et al., 2025 (JUITA)",SMOTE,no especificado,,random forest tras SMOTE con exactitud 97 %
+Este TFM — Logística splines L2 (principal),ninguno (prevalencia natural),validación cruzada anidada 5 × 5,0.8054749859017143,AUROC corregida por bootstrap 0.807
+Este TFM — Elastic net,ninguno (prevalencia natural),validación cruzada anidada 5 × 5,0.8097923964256046,AUROC corregida por bootstrap 0.811
+Este TFM — Random forest,ninguno (prevalencia natural),validación cruzada anidada 5 × 5,0.8072284286121424,AUROC corregida por bootstrap 0.824
+Este TFM — Gradient boosting (hist.),ninguno (prevalencia natural),validación cruzada anidada 5 × 5,0.8046493013516163,AUROC corregida por bootstrap 0.816

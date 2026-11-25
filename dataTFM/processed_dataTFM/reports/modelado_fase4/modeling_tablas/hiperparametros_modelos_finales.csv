@@ -1,0 +1,6 @@
+﻿model,best_params,cv_neg_log_loss,n_iter,converged
+null_prevalence,{},-0.22166697501082094,,True
+logit_spline_l2,"{""C"": 0.031623}",-0.18701997531976924,22.0,True
+elastic_net,"{""C"": 0.1, ""l1_ratio"": 0.75}",-0.1853670613284853,138.0,True
+random_forest,"{""max_features"": 0.5, ""min_samples_leaf"": 80}",-0.18572323587647407,,True
+hist_gb,"{""learning_rate"": 0.01, ""max_leaf_nodes"": 4, ""min_samples_leaf"": 200}",-0.18551891225546085,314.0,True

@@ -1,0 +1,8 @@
+component,version
+python,"3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]"
+platform,Windows-10-10.0.19045-SP0
+pandas,3.0.6
+numpy,2.5.4
+plotly,7.1.0
+kaleido,1.5.0
+IPython,9.17.1

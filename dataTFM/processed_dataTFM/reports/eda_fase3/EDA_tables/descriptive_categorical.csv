@@ -1,0 +1,161 @@
+﻿population,group,variable,category,n,denominator,fraction
+adult,global,gender,Female,2576,4253,0.6056901011051022
+adult,global,gender,Male,1677,4253,0.3943098988948977
+adult,global,hypertension,0,3756,4253,0.8831413120150482
+adult,global,hypertension,1,497,4253,0.1168586879849518
+adult,global,heart_disease,0,3978,4253,0.9353397601692922
+adult,global,heart_disease,1,275,4253,0.06466023983070773
+adult,global,ever_married,Yes,3353,4253,0.7883846696449565
+adult,global,ever_married,No,900,4253,0.21161533035504348
+adult,global,work_type,Private,2790,4253,0.6560075241006349
+adult,global,work_type,Self-employed,807,4253,0.18974841288502234
+adult,global,work_type,Govt_job,651,4253,0.15306842229014814
+adult,global,work_type,Never_worked,5,4253,0.0011756407241946861
+adult,global,Residence_type,Urban,2169,4253,0.5099929461556548
+adult,global,Residence_type,Rural,2084,4253,0.4900070538443452
+adult,global,smoking_status,never smoked,1752,4253,0.411944509757818
+adult,global,smoking_status,Unknown,862,4253,0.2026804608511639
+adult,global,smoking_status,formerly smoked,859,4253,0.20197507641664708
+adult,global,smoking_status,smokes,780,4253,0.18339995297437103
+adult,stroke_0,gender,Female,2437,4006,0.608337493759361
+adult,stroke_0,gender,Male,1569,4006,0.39166250624063903
+adult,stroke_0,hypertension,0,3575,4006,0.8924113829256116
+adult,stroke_0,hypertension,1,431,4006,0.10758861707438842
+adult,stroke_0,heart_disease,0,3778,4006,0.9430853719420869
+adult,stroke_0,heart_disease,1,228,4006,0.05691462805791313
+adult,stroke_0,ever_married,Yes,3133,4006,0.7820768846729905
+adult,stroke_0,ever_married,No,873,4006,0.21792311532700948
+adult,stroke_0,work_type,Private,2641,4006,0.6592611083374937
+adult,stroke_0,work_type,Self-employed,742,4006,0.18522216674987518
+adult,stroke_0,work_type,Govt_job,618,4006,0.15426859710434349
+adult,stroke_0,work_type,Never_worked,5,4006,0.0012481278082875687
+adult,stroke_0,Residence_type,Urban,2035,4006,0.5079880179730404
+adult,stroke_0,Residence_type,Rural,1971,4006,0.49201198202695956
+adult,stroke_0,smoking_status,never smoked,1662,4006,0.4148776834747878
+adult,stroke_0,smoking_status,Unknown,817,4006,0.20394408387418872
+adult,stroke_0,smoking_status,formerly smoked,789,4006,0.19695456814777834
+adult,stroke_0,smoking_status,smokes,738,4006,0.18422366450324512
+adult,stroke_1,gender,Female,139,247,0.562753036437247
+adult,stroke_1,gender,Male,108,247,0.43724696356275305
+adult,stroke_1,hypertension,0,181,247,0.7327935222672065
+adult,stroke_1,hypertension,1,66,247,0.26720647773279355
+adult,stroke_1,heart_disease,0,200,247,0.8097165991902834
+adult,stroke_1,heart_disease,1,47,247,0.1902834008097166
+adult,stroke_1,ever_married,Yes,220,247,0.8906882591093117
+adult,stroke_1,ever_married,No,27,247,0.10931174089068826
+adult,stroke_1,work_type,Private,149,247,0.6032388663967612
+adult,stroke_1,work_type,Self-employed,65,247,0.2631578947368421
+adult,stroke_1,work_type,Govt_job,33,247,0.13360323886639677
+adult,stroke_1,Residence_type,Urban,134,247,0.5425101214574899
+adult,stroke_1,Residence_type,Rural,113,247,0.4574898785425101
+adult,stroke_1,smoking_status,never smoked,90,247,0.3643724696356275
+adult,stroke_1,smoking_status,formerly smoked,70,247,0.2834008097165992
+adult,stroke_1,smoking_status,Unknown,45,247,0.18218623481781376
+adult,stroke_1,smoking_status,smokes,42,247,0.1700404858299595
+full,global,gender,Female,2994,5109,0.5860246623605402
+full,global,gender,Male,2115,5109,0.41397533763945976
+full,global,hypertension,0,4611,5109,0.9025249559600704
+full,global,hypertension,1,498,5109,0.09747504403992954
+full,global,heart_disease,0,4833,5109,0.9459776864357017
+full,global,heart_disease,1,276,5109,0.0540223135642983
+full,global,ever_married,Yes,3353,5109,0.6562928165981601
+full,global,ever_married,No,1756,5109,0.34370718340183987
+full,global,work_type,Private,2924,5109,0.5723233509493052
+full,global,work_type,Self-employed,819,5109,0.16030534351145037
+full,global,work_type,children,687,5109,0.13446858485026425
+full,global,work_type,Govt_job,657,5109,0.1285965942454492
+full,global,work_type,Never_worked,22,5109,0.004306126443531024
+full,global,Residence_type,Urban,2596,5109,0.5081229203366608
+full,global,Residence_type,Rural,2513,5109,0.4918770796633392
+full,global,smoking_status,never smoked,1892,5109,0.37032687414366805
+full,global,smoking_status,Unknown,1544,5109,0.30221178312781366
+full,global,smoking_status,formerly smoked,884,5109,0.17302798982188294
+full,global,smoking_status,smokes,789,5109,0.15443335290663535
+full,stroke_0,gender,Female,2853,4860,0.587037037037037
+full,stroke_0,gender,Male,2007,4860,0.412962962962963
+full,stroke_0,hypertension,0,4428,4860,0.9111111111111111
+full,stroke_0,hypertension,1,432,4860,0.08888888888888889
+full,stroke_0,heart_disease,0,4631,4860,0.952880658436214
+full,stroke_0,heart_disease,1,229,4860,0.047119341563786006
+full,stroke_0,ever_married,Yes,3133,4860,0.6446502057613168
+full,stroke_0,ever_married,No,1727,4860,0.3553497942386831
+full,stroke_0,work_type,Private,2775,4860,0.5709876543209876
+full,stroke_0,work_type,Self-employed,754,4860,0.1551440329218107
+full,stroke_0,work_type,children,685,4860,0.14094650205761317
+full,stroke_0,work_type,Govt_job,624,4860,0.12839506172839507
+full,stroke_0,work_type,Never_worked,22,4860,0.004526748971193415
+full,stroke_0,Residence_type,Urban,2461,4860,0.5063786008230453
+full,stroke_0,Residence_type,Rural,2399,4860,0.49362139917695474
+full,stroke_0,smoking_status,never smoked,1802,4860,0.37078189300411524
+full,stroke_0,smoking_status,Unknown,1497,4860,0.3080246913580247
+full,stroke_0,smoking_status,formerly smoked,814,4860,0.16748971193415638
+full,stroke_0,smoking_status,smokes,747,4860,0.1537037037037037
+full,stroke_1,gender,Female,141,249,0.5662650602409639
+full,stroke_1,gender,Male,108,249,0.43373493975903615
+full,stroke_1,hypertension,0,183,249,0.7349397590361446
+full,stroke_1,hypertension,1,66,249,0.26506024096385544
+full,stroke_1,heart_disease,0,202,249,0.8112449799196787
+full,stroke_1,heart_disease,1,47,249,0.18875502008032127
+full,stroke_1,ever_married,Yes,220,249,0.8835341365461847
+full,stroke_1,ever_married,No,29,249,0.11646586345381527
+full,stroke_1,work_type,Private,149,249,0.5983935742971888
+full,stroke_1,work_type,Self-employed,65,249,0.26104417670682734
+full,stroke_1,work_type,Govt_job,33,249,0.13253012048192772
+full,stroke_1,work_type,children,2,249,0.008032128514056224
+full,stroke_1,Residence_type,Urban,135,249,0.5421686746987951
+full,stroke_1,Residence_type,Rural,114,249,0.4578313253012048
+full,stroke_1,smoking_status,never smoked,90,249,0.3614457831325301
+full,stroke_1,smoking_status,formerly smoked,70,249,0.28112449799196787
+full,stroke_1,smoking_status,Unknown,47,249,0.18875502008032127
+full,stroke_1,smoking_status,smokes,42,249,0.1686746987951807
+age40,global,gender,Female,1723,2940,0.5860544217687075
+age40,global,gender,Male,1217,2940,0.4139455782312925
+age40,global,hypertension,0,2479,2940,0.8431972789115646
+age40,global,hypertension,1,461,2940,0.15680272108843538
+age40,global,heart_disease,0,2667,2940,0.9071428571428571
+age40,global,heart_disease,1,273,2940,0.09285714285714286
+age40,global,ever_married,Yes,2682,2940,0.9122448979591836
+age40,global,ever_married,No,258,2940,0.08775510204081632
+age40,global,work_type,Private,1728,2940,0.5877551020408164
+age40,global,work_type,Self-employed,712,2940,0.24217687074829933
+age40,global,work_type,Govt_job,500,2940,0.17006802721088435
+age40,global,Residence_type,Urban,1500,2940,0.5102040816326531
+age40,global,Residence_type,Rural,1440,2940,0.4897959183673469
+age40,global,smoking_status,never smoked,1161,2940,0.3948979591836735
+age40,global,smoking_status,formerly smoked,703,2940,0.2391156462585034
+age40,global,smoking_status,Unknown,562,2940,0.19115646258503402
+age40,global,smoking_status,smokes,514,2940,0.17482993197278912
+age40,stroke_0,gender,Female,1590,2699,0.5891070766950722
+age40,stroke_0,gender,Male,1109,2699,0.41089292330492777
+age40,stroke_0,hypertension,0,2303,2699,0.8532789922193404
+age40,stroke_0,hypertension,1,396,2699,0.1467210077806595
+age40,stroke_0,heart_disease,0,2473,2699,0.9162652834383105
+age40,stroke_0,heart_disease,1,226,2699,0.08373471656168952
+age40,stroke_0,ever_married,Yes,2467,2699,0.9140422378658762
+age40,stroke_0,ever_married,No,232,2699,0.08595776213412375
+age40,stroke_0,work_type,Private,1583,2699,0.5865135235272323
+age40,stroke_0,work_type,Self-employed,649,2699,0.2404594294183031
+age40,stroke_0,work_type,Govt_job,467,2699,0.17302704705446462
+age40,stroke_0,Residence_type,Urban,1369,2699,0.5072248981104113
+age40,stroke_0,Residence_type,Rural,1330,2699,0.49277510188958873
+age40,stroke_0,smoking_status,never smoked,1072,2699,0.39718414227491666
+age40,stroke_0,smoking_status,formerly smoked,635,2699,0.2352723230826232
+age40,stroke_0,smoking_status,Unknown,517,2699,0.1915524268247499
+age40,stroke_0,smoking_status,smokes,475,2699,0.17599110781771027
+age40,stroke_1,gender,Female,133,241,0.5518672199170125
+age40,stroke_1,gender,Male,108,241,0.44813278008298757
+age40,stroke_1,hypertension,0,176,241,0.7302904564315352
+age40,stroke_1,hypertension,1,65,241,0.2697095435684647
+age40,stroke_1,heart_disease,0,194,241,0.8049792531120332
+age40,stroke_1,heart_disease,1,47,241,0.1950207468879668
+age40,stroke_1,ever_married,Yes,215,241,0.8921161825726142
+age40,stroke_1,ever_married,No,26,241,0.1078838174273859
+age40,stroke_1,work_type,Private,145,241,0.6016597510373444
+age40,stroke_1,work_type,Self-employed,63,241,0.26141078838174275
+age40,stroke_1,work_type,Govt_job,33,241,0.13692946058091288
+age40,stroke_1,Residence_type,Urban,131,241,0.5435684647302904
+age40,stroke_1,Residence_type,Rural,110,241,0.45643153526970953
+age40,stroke_1,smoking_status,never smoked,89,241,0.36929460580912865
+age40,stroke_1,smoking_status,formerly smoked,68,241,0.2821576763485477
+age40,stroke_1,smoking_status,Unknown,45,241,0.18672199170124482
+age40,stroke_1,smoking_status,smokes,39,241,0.16182572614107885

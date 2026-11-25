@@ -1,0 +1,65 @@
+# ============================================================
+# .gitignore del repositorio del TFM
+# Qué NO se sube a GitHub. Revisado con estructura.txt e informe_privacidad.txt (25-11-2026)
+# ============================================================
+
+# --- Entorno virtual, cachés y temporales ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.log
+
+# --- Informes locales de revisión ---
+estructura.txt
+informe_privacidad.txt
+informe_huellas.txt
+lista_a_subir.txt
+**/estado_proyecto_TFM.md
+
+# --- Datos originales (se descargan de Kaggle; ver dataTFM/README.md) ---
+dataTFM/stroke.csv
+
+# --- Datos derivados con una fila por persona ---
+dataTFM/processed_dataTFM/data_audit_fase2/*.csv
+dataTFM/processed_dataTFM/preprocessing/datasets/
+dataTFM/processed_dataTFM/preprocessing/splits/*_fold_membership.csv
+dataTFM/processed_dataTFM/reports/audit_fase2/tables_audit2/05_issues_by_row.csv
+dataTFM/processed_dataTFM/reports/eda_fase3/EDA_tables/adjusted_analysis_exclusions.csv
+**/figure_data_distribution_*.csv
+
+# --- Predicciones y valores SHAP por persona ---
+dataTFM/processed_dataTFM/reports/modelado_fase4/predicciones/
+dataTFM/processed_dataTFM/reports/protocolo_fase4/protocolo_predicciones/
+dataTFM/processed_dataTFM/reports/robustez_fase5/robustez_predicciones/
+dataTFM/processed_dataTFM/reports/contraste_fase5/contraste_tablas/paso4_shap_oof_*.csv
+dataTFM/processed_dataTFM/reports/contraste_fase5/contraste_figuras/figure_data_paso4_shap_dependencia.csv
+dataTFM/processed_dataTFM/reports/robustez_fase5/robustez_figuras/figure_data_paso2_inestabilidad_predicciones.csv
+
+# --- Modelos serializados (se publica modelo_final_especificacion.json) ---
+*.joblib
+
+# --- Copias de seguridad y versiones superadas (no citadas en la memoria) ---
+dataTFM/processed_dataTFM_backup_20261110/
+notebooksTFM_backup_20261110/
+VersionesAvanceTFM/
+dataTFM/processed_dataTFM/reports/eda_fase3_previo/
+dataTFM/processed_dataTFM/reports/figures/
+dataTFM/processed_dataTFM/reports/tables/
+dataTFM/processed_dataTFM/reports/figures_contraste/
+dataTFM/processed_dataTFM/reports/tables_contraste/
+notebooksTFM/analisis_estadistico_TFM.ipynb
+notebooksTFM/auditoria_TFM.ipynb
+notebooksTFM/stroke_contraste_hipotesis.ipynb
+notebooksTFM/entrenamiento_modelos_antiguo_TFM*.ipynb
+informeTFM.txt
+
+# --- Copias sin salidas de los cuadernos (se suben los ejecutados) ---
+notebooksTFM/*_sin_salidas.ipynb

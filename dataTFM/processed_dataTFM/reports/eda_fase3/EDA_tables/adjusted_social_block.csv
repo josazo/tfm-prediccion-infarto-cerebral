@@ -1,0 +1,2 @@
+﻿model,block,statistic,df,p_value_wald_approx,interpretation
+Firth_complete_spline,ever_married_and_work_type,6.1763416702760185,3,0.10333900471718191,Asociacion ajustada; no utilidad predictiva incremental

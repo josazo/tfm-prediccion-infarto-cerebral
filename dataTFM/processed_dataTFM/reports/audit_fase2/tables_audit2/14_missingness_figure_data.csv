@@ -1,0 +1,23 @@
+Población,Variable,Ausentes (%)
+full,gender,0.0
+full,age,0.0
+full,hipertensión,0.0
+full,cardiopatía,0.0
+full,casado_previo,0.0
+full,work_type,0.0
+full,residencia,0.0
+full,glucosa,0.0
+full,bmi,3.9334637964774952
+full,tabaquismo,0.0
+full,stroke,0.0
+adult,gender,0.0
+adult,age,0.0
+adult,hipertensión,0.0
+adult,cardiopatía,0.0
+adult,casado_previo,0.0
+adult,work_type,0.0
+adult,residencia,0.0
+adult,glucosa,0.0
+adult,bmi,4.254818993888105
+adult,tabaquismo,0.0
+adult,stroke,0.0

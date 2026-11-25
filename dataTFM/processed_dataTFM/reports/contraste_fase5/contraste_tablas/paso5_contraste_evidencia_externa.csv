@@ -1,0 +1,11 @@
+﻿variable,expected,evidence,reference,median_importance_position,direction_principal,same_direction_4_models,elastic_net_selection,verdict
+age,+,Principal factor no modificable; la incidencia se duplica por década a partir de los 55 años,"Yousufuddin y Young, Aging 2019; NINDS",1.0,0.9953481553891551,True,1.0,concordante
+hypertension,+,"Factor modificable de mayor riesgo atribuible: OR 2,98 y RAP 47,9 % (INTERSTROKE)","O'Donnell et al., Lancet 2016; AHA/ASA 2024",4.0,0.32799075278400525,True,0.93,concordante
+heart_disease,+,"Causas cardíacas (sobre todo fibrilación auricular): OR 3,17, RAP 9,1 %","O'Donnell et al., Lancet 2016",7.0,0.22676856314502625,True,0.775,concordante
+avg_glucose_level,+,La diabetes y la glucemia elevada aumentan el riesgo; la glucemia es una de las métricas de 'Life's Essential 8',"O'Donnell et al., Lancet 2016; AHA/ASA 2024",2.0,0.5270482306520063,True,1.0,concordante
+smoking_status,+,"Tabaquismo actual: OR 1,67, RAP 12,4 %","O'Donnell et al., Lancet 2016",6.0,0.19969147614745386,True,0.76,concordante
+bmi,+ (atenuado),"El IMC eleva el riesgo, pero ~69 % del exceso por obesidad está mediado por presión arterial, colesterol y glucosa","Lu et al., Lancet 2014",4.0,-0.1454746608758791,True,0.735,discordante
+gender,no establecido,Mayor incidencia en hombres a edades medias; similar o mayor en mujeres a edades avanzadas,NINDS; AHA/ASA 2024,9.0,0.01671404388753787,False,0.59,no evaluable
+Residence_type,sin efecto propio esperado,Sin evidencia de efecto propio; posible marcador de acceso o determinantes sociales,AHA/ASA 2024 (determinantes sociales),8.5,0.08308055315435817,True,0.645,concordante (poco importante)
+ever_married,sin efecto propio esperado,"Sin mecanismo directo; en este conjunto, proxy de edad",EDA del TFM (age_by_social_categories),7.0,-0.17049675711940854,False,0.59,concordante (poco importante)
+work_type,sin efecto propio esperado,"Sin mecanismo directo; en este conjunto, proxy de edad ('children', jubilación)",EDA del TFM,4.5,-0.24358410259841184,True,0.7,a revisar (importancia alta)
